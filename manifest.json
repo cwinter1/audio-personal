@@ -1112,5 +1112,15 @@
     "duration_seconds": 1915.3,
     "description": "Week 01 established why approximate nearest-neighbor search beats brute-force k-NN at scale; this topic is where that theory becomes an operational Postgres decision. pgvector gives you two real indexing strategies -- HNSW and IVFFlat -- with genuinely different build-cost, memory, and operational tradeoffs, plus a whole class of correctness bugs that only show up when a similarity query gets combined with an ordinary SQL WHERE filter (claim status, line of business, effective date) the way every real BFSI query does.\n\n- vector/halfvec/sparsevec storage cost is a real capacity-planning number, not an afterthought -- a 5M-row table of 1536-dim vectors is ~28.65 GB in vector(1536) vs. ~14.34 GB in halfvec(1536)\n- HNSW needs no 'data must exist before building' precondition and no lists tuning; IVFFlat needs both, via a two-regime heuristic (rows/1000 up to 1M rows, then sqrt(rows))\n- Post-filtering a top-k ANN result by a SQL predicate can silently return far fewer rows than requested when the predicate is selective -- pre-filtering (filter-then-rank) is the fix, and hnsw.iterative_scan is pgvector's built-in recovery mechanism for this\n- The index is only used for ORDER BY embedding <=> $1 LIMIT k -- dropping LIMIT (a common ORM footgun) silently falls back to a full sequential scan and sort, and EXPLAIN (ANALYZE, BUFFERS) is how you prove it either way\n- The HNSW-vs-IVFFlat choice is also a real capability difference, not just a tuning knob: IVFFlat has no sparsevec_* or vect",
     "link": "https://github.com/cwinter1/news/issues/319"
+  },
+  {
+    "filename": "daily_2026-11-29_the-agent-of-agents-authority-problem.mp3",
+    "source": "daily",
+    "date": "2026-11-29",
+    "title": "🔐 The \"Agent of Agents\" Authority Problem",
+    "size_bytes": 7805516,
+    "duration_seconds": 1951.3,
+    "description": "A super-orchestrator agent that spawns sub-agents faces a hard question: how much authority does each sub-agent inherit? Naive credential-passing risks a low-trust sub-agent silently gaining high-trust access.\n\n- Zero-trust boundaries mean each sub-agent gets only the minimum scope it needs for its specific task, not the orchestrator's full credential set\n- Credential scoping should narrow at every level of delegation, never widen\n- Escalation-of-privilege risk grows with delegation depth -- a 3-level-deep sub-agent is the hardest to audit\n- Auditability requires logging exactly which credential scope was handed to which sub-agent, not just that 'an agent ran'",
+    "link": "https://github.com/cwinter1/news/issues/320"
   }
 ]
