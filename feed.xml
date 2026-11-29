@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 07:19:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 08:05:24 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -2980,6 +2980,38 @@ Source: https://github.com/cwinter1/news/issues/320</itunes:summary>
 - Credential scoping should narrow at every level of delegation, never widen
 - Escalation-of-privilege risk grows with delegation depth -- a 3-level-deep sub-agent is the hardest to audit
 - Auditability requires logging exactly which credential scope was handed to which sub-agent, not just that 'an agent ran'</p><p><a href="https://github.com/cwinter1/news/issues/320">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🧭 Milvus &amp; Qdrant: What a Dedicated Vector Store Buys You</title>
+      <itunes:title>🧭 Milvus &amp; Qdrant: What a Dedicated Vector Store Buys You</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/321</link>
+      <guid isPermaLink="false">fde_2026-11-29_milvus-qdrant-what-a-dedicated-vector-store-buys-you.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>173</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:33:00</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-11-29_milvus-qdrant-what-a-dedicated-vector-store-buys-you.mp3" length="7919084" type="audio/mpeg" />
+      <description>Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.
+
+- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer
+- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
+- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
+- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default
+
+Source: https://github.com/cwinter1/news/issues/321</description>
+      <itunes:summary>Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.
+
+- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer
+- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
+- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
+- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default
+
+Source: https://github.com/cwinter1/news/issues/321</itunes:summary>
+      <content:encoded><![CDATA[<p>Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.</p><p>- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer
+- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
+- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
+- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default</p><p><a href="https://github.com/cwinter1/news/issues/321">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
