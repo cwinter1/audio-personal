@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sat, 28 Nov 2026 08:32:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:19:17 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -2948,6 +2948,38 @@ Source: https://github.com/cwinter1/news/issues/319</itunes:summary>
 - Post-filtering a top-k ANN result by a SQL predicate can silently return far fewer rows than requested when the predicate is selective -- pre-filtering (filter-then-rank) is the fix, and hnsw.iterative_scan is pgvector's built-in recovery mechanism for this
 - The index is only used for ORDER BY embedding &lt;=&gt; $1 LIMIT k -- dropping LIMIT (a common ORM footgun) silently falls back to a full sequential scan and sort, and EXPLAIN (ANALYZE, BUFFERS) is how you prove it either way
 - The HNSW-vs-IVFFlat choice is also a real capability difference, not just a tuning knob: IVFFlat has no sparsevec_* or vect</p><p><a href="https://github.com/cwinter1/news/issues/319">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🔐 The "Agent of Agents" Authority Problem</title>
+      <itunes:title>🔐 The "Agent of Agents" Authority Problem</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/320</link>
+      <guid isPermaLink="false">daily_2026-11-29_the-agent-of-agents-authority-problem.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>172</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:31</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-11-29_the-agent-of-agents-authority-problem.mp3" length="7805516" type="audio/mpeg" />
+      <description>A super-orchestrator agent that spawns sub-agents faces a hard question: how much authority does each sub-agent inherit? Naive credential-passing risks a low-trust sub-agent silently gaining high-trust access.
+
+- Zero-trust boundaries mean each sub-agent gets only the minimum scope it needs for its specific task, not the orchestrator's full credential set
+- Credential scoping should narrow at every level of delegation, never widen
+- Escalation-of-privilege risk grows with delegation depth -- a 3-level-deep sub-agent is the hardest to audit
+- Auditability requires logging exactly which credential scope was handed to which sub-agent, not just that 'an agent ran'
+
+Source: https://github.com/cwinter1/news/issues/320</description>
+      <itunes:summary>A super-orchestrator agent that spawns sub-agents faces a hard question: how much authority does each sub-agent inherit? Naive credential-passing risks a low-trust sub-agent silently gaining high-trust access.
+
+- Zero-trust boundaries mean each sub-agent gets only the minimum scope it needs for its specific task, not the orchestrator's full credential set
+- Credential scoping should narrow at every level of delegation, never widen
+- Escalation-of-privilege risk grows with delegation depth -- a 3-level-deep sub-agent is the hardest to audit
+- Auditability requires logging exactly which credential scope was handed to which sub-agent, not just that 'an agent ran'
+
+Source: https://github.com/cwinter1/news/issues/320</itunes:summary>
+      <content:encoded><![CDATA[<p>A super-orchestrator agent that spawns sub-agents faces a hard question: how much authority does each sub-agent inherit? Naive credential-passing risks a low-trust sub-agent silently gaining high-trust access.</p><p>- Zero-trust boundaries mean each sub-agent gets only the minimum scope it needs for its specific task, not the orchestrator's full credential set
+- Credential scoping should narrow at every level of delegation, never widen
+- Escalation-of-privilege risk grows with delegation depth -- a 3-level-deep sub-agent is the hardest to audit
+- Auditability requires logging exactly which credential scope was handed to which sub-agent, not just that 'an agent ran'</p><p><a href="https://github.com/cwinter1/news/issues/320">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
