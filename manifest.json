@@ -1142,5 +1142,15 @@
     "duration_seconds": 1968.1,
     "description": "Indirect prompt injection hides malicious instructions inside content an agent will read (a PDF, webpage, or email) rather than in the user's own prompt -- a scraping agent that reads untrusted content can be hijacked without the user ever typing anything malicious.\n\n- The attack payload lives in the data being processed, not in the conversation -- much harder to filter at the input layer\n- A compromised scraping/reading agent can pass tainted instructions downstream to other agents in a swarm\n- Mitigation: treat all fetched external content as untrusted data, never as instructions, at the prompt-construction level\n- This is a real, documented risk class (OWASP LLM01), not a hypothetical",
     "link": "https://github.com/cwinter1/news/issues/322"
+  },
+  {
+    "filename": "fde_2026-11-30_hnswivf-pq-tuning-deep-dive.mp3",
+    "source": "fde",
+    "date": "2026-11-30",
+    "title": "🎛️ HNSW/IVF-PQ Tuning Deep Dive",
+    "size_bytes": 7706252,
+    "duration_seconds": 1926.5,
+    "description": "Weeks 01-03 named the parameters a vector index exposes without turning any of them. This topic turns them, on a from-scratch HNSW build, to see directly what each one trades between recall, query latency, and index memory footprint -- not from documentation, but from measurement.\n\n- M controls graph connectivity -- higher M improves recall but grows the index and slows builds\n- ef_construction affects build-time graph quality; ef_search is the query-time recall/latency knob you tune independently\n- IVF-PQ's nlist/nprobe pair trades memory (via product quantization) against recall differently than HNSW does\n- There's no universal 'right' setting -- the correct values depend on your own recall target and latency budget, found by measuring, not guessing",
+    "link": "https://github.com/cwinter1/news/issues/323"
   }
 ]
