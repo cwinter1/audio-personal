@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 29 Nov 2026 08:05:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:08:54 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3012,6 +3012,38 @@ Source: https://github.com/cwinter1/news/issues/321</itunes:summary>
 - That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
 - Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
 - Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default</p><p><a href="https://github.com/cwinter1/news/issues/321">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 💉 Indirect Prompt Injection in Multi-Agent Swarms</title>
+      <itunes:title>💉 Indirect Prompt Injection in Multi-Agent Swarms</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/322</link>
+      <guid isPermaLink="false">daily_2026-11-30_indirect-prompt-injection-in-multi-agent-swarms.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>174</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:48</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-11-30_indirect-prompt-injection-in-multi-agent-swarms.mp3" length="7872524" type="audio/mpeg" />
+      <description>Indirect prompt injection hides malicious instructions inside content an agent will read (a PDF, webpage, or email) rather than in the user's own prompt -- a scraping agent that reads untrusted content can be hijacked without the user ever typing anything malicious.
+
+- The attack payload lives in the data being processed, not in the conversation -- much harder to filter at the input layer
+- A compromised scraping/reading agent can pass tainted instructions downstream to other agents in a swarm
+- Mitigation: treat all fetched external content as untrusted data, never as instructions, at the prompt-construction level
+- This is a real, documented risk class (OWASP LLM01), not a hypothetical
+
+Source: https://github.com/cwinter1/news/issues/322</description>
+      <itunes:summary>Indirect prompt injection hides malicious instructions inside content an agent will read (a PDF, webpage, or email) rather than in the user's own prompt -- a scraping agent that reads untrusted content can be hijacked without the user ever typing anything malicious.
+
+- The attack payload lives in the data being processed, not in the conversation -- much harder to filter at the input layer
+- A compromised scraping/reading agent can pass tainted instructions downstream to other agents in a swarm
+- Mitigation: treat all fetched external content as untrusted data, never as instructions, at the prompt-construction level
+- This is a real, documented risk class (OWASP LLM01), not a hypothetical
+
+Source: https://github.com/cwinter1/news/issues/322</itunes:summary>
+      <content:encoded><![CDATA[<p>Indirect prompt injection hides malicious instructions inside content an agent will read (a PDF, webpage, or email) rather than in the user's own prompt -- a scraping agent that reads untrusted content can be hijacked without the user ever typing anything malicious.</p><p>- The attack payload lives in the data being processed, not in the conversation -- much harder to filter at the input layer
+- A compromised scraping/reading agent can pass tainted instructions downstream to other agents in a swarm
+- Mitigation: treat all fetched external content as untrusted data, never as instructions, at the prompt-construction level
+- This is a real, documented risk class (OWASP LLM01), not a hypothetical</p><p><a href="https://github.com/cwinter1/news/issues/322">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
