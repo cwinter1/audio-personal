@@ -1162,5 +1162,15 @@
     "duration_seconds": 1846.0,
     "description": "Rapid AI-assisted prototyping makes it easy to accumulate autonomous scripts with hardcoded secrets, missing input validation, or overly broad permissions -- each one a small, easily-overlooked security liability.\n\n- Hardcoded secrets in AI-generated code are a common, easily-missed pattern when moving fast\n- Broad default permissions ('just make it work') tend to stick around long after the prototype phase\n- A lightweight pre-deploy checklist (secrets scan, permission review) catches most of this cheaply\n- This is exactly why this repo's own CLAUDE.md bans hardcoded secrets and mandates a review before any real deploy",
     "link": "https://github.com/cwinter1/news/issues/324"
+  },
+  {
+    "filename": "fde_2026-12-01_bm25-hybrid-search-when-vector-search-isnt-the-right-tool.mp3",
+    "source": "fde",
+    "date": "2026-12-01",
+    "title": "🔤 BM25 Hybrid Search: When Vector Search Isn't the Right Tool",
+    "size_bytes": 7684268,
+    "duration_seconds": 1921.0,
+    "description": "Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.\n\n- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together\n- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups\n- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend\n- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes",
+    "link": "https://github.com/cwinter1/news/issues/325"
   }
 ]
