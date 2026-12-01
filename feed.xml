@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 09:07:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:06:08 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3076,6 +3076,38 @@ Source: https://github.com/cwinter1/news/issues/323</itunes:summary>
 - ef_construction affects build-time graph quality; ef_search is the query-time recall/latency knob you tune independently
 - IVF-PQ's nlist/nprobe pair trades memory (via product quantization) against recall differently than HNSW does
 - There's no universal 'right' setting -- the correct values depend on your own recall target and latency budget, found by measuring, not guessing</p><p><a href="https://github.com/cwinter1/news/issues/323">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] ⚠️ Vibe Coding vs. Unmanaged Agent Proliferation</title>
+      <itunes:title>⚠️ Vibe Coding vs. Unmanaged Agent Proliferation</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/324</link>
+      <guid isPermaLink="false">daily_2026-12-01_vibe-coding-vs-unmanaged-agent-proliferation.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>176</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:46</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-01_vibe-coding-vs-unmanaged-agent-proliferation.mp3" length="7384076" type="audio/mpeg" />
+      <description>Rapid AI-assisted prototyping makes it easy to accumulate autonomous scripts with hardcoded secrets, missing input validation, or overly broad permissions -- each one a small, easily-overlooked security liability.
+
+- Hardcoded secrets in AI-generated code are a common, easily-missed pattern when moving fast
+- Broad default permissions ('just make it work') tend to stick around long after the prototype phase
+- A lightweight pre-deploy checklist (secrets scan, permission review) catches most of this cheaply
+- This is exactly why this repo's own CLAUDE.md bans hardcoded secrets and mandates a review before any real deploy
+
+Source: https://github.com/cwinter1/news/issues/324</description>
+      <itunes:summary>Rapid AI-assisted prototyping makes it easy to accumulate autonomous scripts with hardcoded secrets, missing input validation, or overly broad permissions -- each one a small, easily-overlooked security liability.
+
+- Hardcoded secrets in AI-generated code are a common, easily-missed pattern when moving fast
+- Broad default permissions ('just make it work') tend to stick around long after the prototype phase
+- A lightweight pre-deploy checklist (secrets scan, permission review) catches most of this cheaply
+- This is exactly why this repo's own CLAUDE.md bans hardcoded secrets and mandates a review before any real deploy
+
+Source: https://github.com/cwinter1/news/issues/324</itunes:summary>
+      <content:encoded><![CDATA[<p>Rapid AI-assisted prototyping makes it easy to accumulate autonomous scripts with hardcoded secrets, missing input validation, or overly broad permissions -- each one a small, easily-overlooked security liability.</p><p>- Hardcoded secrets in AI-generated code are a common, easily-missed pattern when moving fast
+- Broad default permissions ('just make it work') tend to stick around long after the prototype phase
+- A lightweight pre-deploy checklist (secrets scan, permission review) catches most of this cheaply
+- This is exactly why this repo's own CLAUDE.md bans hardcoded secrets and mandates a review before any real deploy</p><p><a href="https://github.com/cwinter1/news/issues/324">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
