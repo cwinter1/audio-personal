@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 16:06:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:49:16 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3108,6 +3108,38 @@ Source: https://github.com/cwinter1/news/issues/324</itunes:summary>
 - Broad default permissions ('just make it work') tend to stick around long after the prototype phase
 - A lightweight pre-deploy checklist (secrets scan, permission review) catches most of this cheaply
 - This is exactly why this repo's own CLAUDE.md bans hardcoded secrets and mandates a review before any real deploy</p><p><a href="https://github.com/cwinter1/news/issues/324">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🔤 BM25 Hybrid Search: When Vector Search Isn't the Right Tool</title>
+      <itunes:title>🔤 BM25 Hybrid Search: When Vector Search Isn't the Right Tool</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/325</link>
+      <guid isPermaLink="false">fde_2026-12-01_bm25-hybrid-search-when-vector-search-isnt-the-right-tool.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>177</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:01</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-01_bm25-hybrid-search-when-vector-search-isnt-the-right-tool.mp3" length="7684268" type="audio/mpeg" />
+      <description>Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.
+
+- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together
+- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups
+- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend
+- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes
+
+Source: https://github.com/cwinter1/news/issues/325</description>
+      <itunes:summary>Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.
+
+- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together
+- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups
+- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend
+- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes
+
+Source: https://github.com/cwinter1/news/issues/325</itunes:summary>
+      <content:encoded><![CDATA[<p>Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.</p><p>- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together
+- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups
+- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend
+- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes</p><p><a href="https://github.com/cwinter1/news/issues/325">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
