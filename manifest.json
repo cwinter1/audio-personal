@@ -1152,5 +1152,15 @@
     "duration_seconds": 1926.5,
     "description": "Weeks 01-03 named the parameters a vector index exposes without turning any of them. This topic turns them, on a from-scratch HNSW build, to see directly what each one trades between recall, query latency, and index memory footprint -- not from documentation, but from measurement.\n\n- M controls graph connectivity -- higher M improves recall but grows the index and slows builds\n- ef_construction affects build-time graph quality; ef_search is the query-time recall/latency knob you tune independently\n- IVF-PQ's nlist/nprobe pair trades memory (via product quantization) against recall differently than HNSW does\n- There's no universal 'right' setting -- the correct values depend on your own recall target and latency budget, found by measuring, not guessing",
     "link": "https://github.com/cwinter1/news/issues/323"
+  },
+  {
+    "filename": "daily_2026-12-01_vibe-coding-vs-unmanaged-agent-proliferation.mp3",
+    "source": "daily",
+    "date": "2026-12-01",
+    "title": "⚠️ Vibe Coding vs. Unmanaged Agent Proliferation",
+    "size_bytes": 7384076,
+    "duration_seconds": 1846.0,
+    "description": "Rapid AI-assisted prototyping makes it easy to accumulate autonomous scripts with hardcoded secrets, missing input validation, or overly broad permissions -- each one a small, easily-overlooked security liability.\n\n- Hardcoded secrets in AI-generated code are a common, easily-missed pattern when moving fast\n- Broad default permissions ('just make it work') tend to stick around long after the prototype phase\n- A lightweight pre-deploy checklist (secrets scan, permission review) catches most of this cheaply\n- This is exactly why this repo's own CLAUDE.md bans hardcoded secrets and mandates a review before any real deploy",
+    "link": "https://github.com/cwinter1/news/issues/324"
   }
 ]
