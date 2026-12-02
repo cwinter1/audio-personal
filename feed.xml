@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 16:49:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:34:52 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3140,6 +3140,38 @@ Source: https://github.com/cwinter1/news/issues/325</itunes:summary>
 - Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups
 - Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend
 - The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes</p><p><a href="https://github.com/cwinter1/news/issues/325">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🪪 Agentic Identity &amp; Access Management (IAM)</title>
+      <itunes:title>🪪 Agentic Identity &amp; Access Management (IAM)</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/326</link>
+      <guid isPermaLink="false">daily_2026-12-02_agentic-identity-access-management-iam.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>178</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:28:52</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-02_agentic-identity-access-management-iam.mp3" length="6929228" type="audio/mpeg" />
+      <description>Traditional human-oriented API keys don't scale to an agent making thousands of autonomous tool calls -- agentic IAM needs short-lived, narrowly-scoped, automatically-rotated machine identities instead.
+
+- Short-lived credentials (minutes/hours, not months) limit the damage window if one leaks
+- Per-agent (not per-human) identity makes it possible to audit exactly which agent did what
+- Workload-identity frameworks (e.g. SPIFFE/SPIRE) are built specifically for this machine-to-machine trust problem
+- Rotation needs to be automatic -- manual rotation doesn't scale past a handful of agents
+
+Source: https://github.com/cwinter1/news/issues/326</description>
+      <itunes:summary>Traditional human-oriented API keys don't scale to an agent making thousands of autonomous tool calls -- agentic IAM needs short-lived, narrowly-scoped, automatically-rotated machine identities instead.
+
+- Short-lived credentials (minutes/hours, not months) limit the damage window if one leaks
+- Per-agent (not per-human) identity makes it possible to audit exactly which agent did what
+- Workload-identity frameworks (e.g. SPIFFE/SPIRE) are built specifically for this machine-to-machine trust problem
+- Rotation needs to be automatic -- manual rotation doesn't scale past a handful of agents
+
+Source: https://github.com/cwinter1/news/issues/326</itunes:summary>
+      <content:encoded><![CDATA[<p>Traditional human-oriented API keys don't scale to an agent making thousands of autonomous tool calls -- agentic IAM needs short-lived, narrowly-scoped, automatically-rotated machine identities instead.</p><p>- Short-lived credentials (minutes/hours, not months) limit the damage window if one leaks
+- Per-agent (not per-human) identity makes it possible to audit exactly which agent did what
+- Workload-identity frameworks (e.g. SPIFFE/SPIRE) are built specifically for this machine-to-machine trust problem
+- Rotation needs to be automatic -- manual rotation doesn't scale past a handful of agents</p><p><a href="https://github.com/cwinter1/news/issues/326">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
