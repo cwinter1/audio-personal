@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Wed, 02 Dec 2026 21:34:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:11:02 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3172,6 +3172,38 @@ Source: https://github.com/cwinter1/news/issues/326</itunes:summary>
 - Per-agent (not per-human) identity makes it possible to audit exactly which agent did what
 - Workload-identity frameworks (e.g. SPIFFE/SPIRE) are built specifically for this machine-to-machine trust problem
 - Rotation needs to be automatic -- manual rotation doesn't scale past a handful of agents</p><p><a href="https://github.com/cwinter1/news/issues/326">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🏚️ Streaming Vector Infra Against Legacy Sources</title>
+      <itunes:title>🏚️ Streaming Vector Infra Against Legacy Sources</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/327</link>
+      <guid isPermaLink="false">fde_2026-12-02_streaming-vector-infra-against-legacy-sources.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>179</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:28:56</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-02_streaming-vector-infra-against-legacy-sources.mp3" length="6945356" type="audio/mpeg" />
+      <description>Week 06 built the pipeline: Kafka topics, consumer groups, idempotent upsert into the vector index. This topic's lesson is that the source sets the latency floor -- no amount of downstream engineering makes a mainframe nightly batch extract into real-time data, a real and common constraint in BFSI where core systems are still on-prem MSSQL/Oracle or COBOL mainframes with only partial cloud migration.
+
+- Change data capture (CDC) on MSSQL/Oracle has real mechanics -- sys.sp_cdc_enable_table, DBMS_LOGMNR -- with real latency and load implications
+- A watermark/staleness contract is how downstream consumers know how fresh (or stale) the data behind a retrieval result actually is
+- Event-time vs. processing-time merging matters when a legacy batch extract lands hours after the events it describes
+- Being honest about your source's real latency floor is a design input, not a failure to engineer around
+
+Source: https://github.com/cwinter1/news/issues/327</description>
+      <itunes:summary>Week 06 built the pipeline: Kafka topics, consumer groups, idempotent upsert into the vector index. This topic's lesson is that the source sets the latency floor -- no amount of downstream engineering makes a mainframe nightly batch extract into real-time data, a real and common constraint in BFSI where core systems are still on-prem MSSQL/Oracle or COBOL mainframes with only partial cloud migration.
+
+- Change data capture (CDC) on MSSQL/Oracle has real mechanics -- sys.sp_cdc_enable_table, DBMS_LOGMNR -- with real latency and load implications
+- A watermark/staleness contract is how downstream consumers know how fresh (or stale) the data behind a retrieval result actually is
+- Event-time vs. processing-time merging matters when a legacy batch extract lands hours after the events it describes
+- Being honest about your source's real latency floor is a design input, not a failure to engineer around
+
+Source: https://github.com/cwinter1/news/issues/327</itunes:summary>
+      <content:encoded><![CDATA[<p>Week 06 built the pipeline: Kafka topics, consumer groups, idempotent upsert into the vector index. This topic's lesson is that the source sets the latency floor -- no amount of downstream engineering makes a mainframe nightly batch extract into real-time data, a real and common constraint in BFSI where core systems are still on-prem MSSQL/Oracle or COBOL mainframes with only partial cloud migration.</p><p>- Change data capture (CDC) on MSSQL/Oracle has real mechanics -- sys.sp_cdc_enable_table, DBMS_LOGMNR -- with real latency and load implications
+- A watermark/staleness contract is how downstream consumers know how fresh (or stale) the data behind a retrieval result actually is
+- Event-time vs. processing-time merging matters when a legacy batch extract lands hours after the events it describes
+- Being honest about your source's real latency floor is a design input, not a failure to engineer around</p><p><a href="https://github.com/cwinter1/news/issues/327">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
