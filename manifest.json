@@ -1172,5 +1172,15 @@
     "duration_seconds": 1921.0,
     "description": "Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.\n\n- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together\n- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups\n- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend\n- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes",
     "link": "https://github.com/cwinter1/news/issues/325"
+  },
+  {
+    "filename": "daily_2026-12-02_agentic-identity-access-management-iam.mp3",
+    "source": "daily",
+    "date": "2026-12-02",
+    "title": "🪪 Agentic Identity & Access Management (IAM)",
+    "size_bytes": 6929228,
+    "duration_seconds": 1732.2,
+    "description": "Traditional human-oriented API keys don't scale to an agent making thousands of autonomous tool calls -- agentic IAM needs short-lived, narrowly-scoped, automatically-rotated machine identities instead.\n\n- Short-lived credentials (minutes/hours, not months) limit the damage window if one leaks\n- Per-agent (not per-human) identity makes it possible to audit exactly which agent did what\n- Workload-identity frameworks (e.g. SPIFFE/SPIRE) are built specifically for this machine-to-machine trust problem\n- Rotation needs to be automatic -- manual rotation doesn't scale past a handful of agents",
+    "link": "https://github.com/cwinter1/news/issues/326"
   }
 ]
