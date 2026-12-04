@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 01:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:40:01 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3236,6 +3236,38 @@ Source: https://github.com/cwinter1/news/issues/328</itunes:summary>
 - Any memory-write path fed by untrusted external content is a potential injection point
 - Mitigation: validate/sanitize before writing to persistent memory, don't just trust whatever the model wants to save
 - Periodic memory review/audit is a real, practical defense for any long-running personal agent system</p><p><a href="https://github.com/cwinter1/news/issues/328">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 📄 Layout-Aware Document Parsing</title>
+      <itunes:title>📄 Layout-Aware Document Parsing</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/329</link>
+      <guid isPermaLink="false">fde_2026-12-04_layout-aware-document-parsing.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>181</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:10:40</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-04_layout-aware-document-parsing.mp3" length="3842496" type="audio/mpeg" />
+      <description>Weeks 01-07 assumed the input to a pipeline was already a clean vector or a well-formed database row. Real BFSI documents rarely arrive that way -- a claim form is a scanned fax with a ruled table on it, a loan application is a multi-column PDF. This topic is about reconstructing correct reading order and structure before any of that text can be embedded.
+
+- Multi-column layouts break naive top-to-bottom text extraction -- reading order has to be reconstructed from spatial position, not raw document order
+- Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use
+- OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all
+- Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting
+
+Source: https://github.com/cwinter1/news/issues/329</description>
+      <itunes:summary>Weeks 01-07 assumed the input to a pipeline was already a clean vector or a well-formed database row. Real BFSI documents rarely arrive that way -- a claim form is a scanned fax with a ruled table on it, a loan application is a multi-column PDF. This topic is about reconstructing correct reading order and structure before any of that text can be embedded.
+
+- Multi-column layouts break naive top-to-bottom text extraction -- reading order has to be reconstructed from spatial position, not raw document order
+- Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use
+- OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all
+- Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting
+
+Source: https://github.com/cwinter1/news/issues/329</itunes:summary>
+      <content:encoded><![CDATA[<p>Weeks 01-07 assumed the input to a pipeline was already a clean vector or a well-formed database row. Real BFSI documents rarely arrive that way -- a claim form is a scanned fax with a ruled table on it, a loan application is a multi-column PDF. This topic is about reconstructing correct reading order and structure before any of that text can be embedded.</p><p>- Multi-column layouts break naive top-to-bottom text extraction -- reading order has to be reconstructed from spatial position, not raw document order
+- Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use
+- OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all
+- Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting</p><p><a href="https://github.com/cwinter1/news/issues/329">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
