@@ -1202,5 +1202,15 @@
     "duration_seconds": 1943.6,
     "description": "A stateful agent that stores information for future use (like this session's own memory system) has a new attack surface: an attacker who can get false information written to memory can permanently distort future decisions, long after the original interaction ends.\n\n- Unlike prompt injection, memory poisoning has a lasting effect across future, unrelated sessions\n- Any memory-write path fed by untrusted external content is a potential injection point\n- Mitigation: validate/sanitize before writing to persistent memory, don't just trust whatever the model wants to save\n- Periodic memory review/audit is a real, practical defense for any long-running personal agent system",
     "link": "https://github.com/cwinter1/news/issues/328"
+  },
+  {
+    "filename": "fde_2026-12-04_layout-aware-document-parsing.mp3",
+    "source": "fde",
+    "date": "2026-12-04",
+    "title": "📄 Layout-Aware Document Parsing",
+    "size_bytes": 3842496,
+    "duration_seconds": 640.4,
+    "description": "Weeks 01-07 assumed the input to a pipeline was already a clean vector or a well-formed database row. Real BFSI documents rarely arrive that way -- a claim form is a scanned fax with a ruled table on it, a loan application is a multi-column PDF. This topic is about reconstructing correct reading order and structure before any of that text can be embedded.\n\n- Multi-column layouts break naive top-to-bottom text extraction -- reading order has to be reconstructed from spatial position, not raw document order\n- Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use\n- OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all\n- Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting",
+    "link": "https://github.com/cwinter1/news/issues/329"
   }
 ]
