@@ -1212,5 +1212,15 @@
     "duration_seconds": 640.4,
     "description": "Weeks 01-07 assumed the input to a pipeline was already a clean vector or a well-formed database row. Real BFSI documents rarely arrive that way -- a claim form is a scanned fax with a ruled table on it, a loan application is a multi-column PDF. This topic is about reconstructing correct reading order and structure before any of that text can be embedded.\n\n- Multi-column layouts break naive top-to-bottom text extraction -- reading order has to be reconstructed from spatial position, not raw document order\n- Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use\n- OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all\n- Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting",
     "link": "https://github.com/cwinter1/news/issues/329"
+  },
+  {
+    "filename": "daily_2026-12-05_the-claude-artifacts-system.mp3",
+    "source": "daily",
+    "date": "2026-12-05",
+    "title": "🖼️ The Claude Artifacts System",
+    "size_bytes": 7260908,
+    "duration_seconds": 1815.2,
+    "description": "Claude Artifacts generates code and renders it live in an isolated preview pane, letting you iterate on a UI without leaving the conversation. The core trick is sandboxed rendering plus versioned re-generation.\n\n- Generated code renders in an isolated iframe/sandbox, not the main app's execution context\n- Each edit re-renders a new version rather than mutating the live one in place\n- A strict content-security-policy prevents the rendered code from accessing the parent page\n- The hard part isn't generation -- it's safe, fast, isolated rendering of untrusted code",
+    "link": "https://github.com/cwinter1/news/issues/330"
   }
 ]
