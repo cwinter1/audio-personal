@@ -1222,5 +1222,15 @@
     "duration_seconds": 1815.2,
     "description": "Claude Artifacts generates code and renders it live in an isolated preview pane, letting you iterate on a UI without leaving the conversation. The core trick is sandboxed rendering plus versioned re-generation.\n\n- Generated code renders in an isolated iframe/sandbox, not the main app's execution context\n- Each edit re-renders a new version rather than mutating the live one in place\n- A strict content-security-policy prevents the rendered code from accessing the parent page\n- The hard part isn't generation -- it's safe, fast, isolated rendering of untrusted code",
     "link": "https://github.com/cwinter1/news/issues/330"
+  },
+  {
+    "filename": "fde_2026-12-05_semantic-chunking-strategies.mp3",
+    "source": "fde",
+    "date": "2026-12-05",
+    "title": "✂️ Semantic Chunking Strategies",
+    "size_bytes": 4721040,
+    "duration_seconds": 786.8,
+    "description": "Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.\n\n- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half\n- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute\n- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size\n- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance",
+    "link": "https://github.com/cwinter1/news/issues/331"
   }
 ]
