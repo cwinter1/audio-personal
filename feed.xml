@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 07:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:35:59 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3300,6 +3300,38 @@ Source: https://github.com/cwinter1/news/issues/330</itunes:summary>
 - Each edit re-renders a new version rather than mutating the live one in place
 - A strict content-security-policy prevents the rendered code from accessing the parent page
 - The hard part isn't generation -- it's safe, fast, isolated rendering of untrusted code</p><p><a href="https://github.com/cwinter1/news/issues/330">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] ✂️ Semantic Chunking Strategies</title>
+      <itunes:title>✂️ Semantic Chunking Strategies</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/331</link>
+      <guid isPermaLink="false">fde_2026-12-05_semantic-chunking-strategies.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>183</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:13:07</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-05_semantic-chunking-strategies.mp3" length="4721040" type="audio/mpeg" />
+      <description>Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.
+
+- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half
+- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
+- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
+- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance
+
+Source: https://github.com/cwinter1/news/issues/331</description>
+      <itunes:summary>Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.
+
+- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half
+- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
+- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
+- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance
+
+Source: https://github.com/cwinter1/news/issues/331</itunes:summary>
+      <content:encoded><![CDATA[<p>Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.</p><p>- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half
+- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
+- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
+- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance</p><p><a href="https://github.com/cwinter1/news/issues/331">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
