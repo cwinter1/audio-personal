@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 08:36:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:28:36 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3332,6 +3332,35 @@ Source: https://github.com/cwinter1/news/issues/331</itunes:summary>
 - Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
 - Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
 - Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance</p><p><a href="https://github.com/cwinter1/news/issues/331">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🧱 Sandboxing Agentic Execution: Micro-VMs &amp; Egress Filtering</title>
+      <itunes:title>🧱 Sandboxing Agentic Execution: Micro-VMs &amp; Egress Filtering</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/332</link>
+      <guid isPermaLink="false">daily_2026-12-06_sandboxing-agentic-execution-micro-vms-egress-filtering.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>184</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:59</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-06_sandboxing-agentic-execution-micro-vms-egress-filtering.mp3" length="7917452" type="audio/mpeg" />
+      <description>Executing untrusted, model-generated code safely: Docker sandbox isolation techniques and the harder, more current version of the same problem -- micro-VMs and network egress filtering for local AI models with real tool access. Merges two topics that were independently describing the same isolation threat model 25 days apart.
+
+- A Docker container alone is a weaker isolation boundary than a micro-VM -- the difference matters specifically once an agent can execute genuinely untrusted, model-generated code
+- Egress filtering (what a sandboxed process can reach on the network) is as important as filesystem isolation -- a sandboxed process that can still exfiltrate data over HTTP isn't actually contained
+- The threat model for sandboxing 'model-generated code' and 'an autonomous agent with tool access' is the same problem at different scales, not two separate concerns
+
+Source: https://github.com/cwinter1/news/issues/332</description>
+      <itunes:summary>Executing untrusted, model-generated code safely: Docker sandbox isolation techniques and the harder, more current version of the same problem -- micro-VMs and network egress filtering for local AI models with real tool access. Merges two topics that were independently describing the same isolation threat model 25 days apart.
+
+- A Docker container alone is a weaker isolation boundary than a micro-VM -- the difference matters specifically once an agent can execute genuinely untrusted, model-generated code
+- Egress filtering (what a sandboxed process can reach on the network) is as important as filesystem isolation -- a sandboxed process that can still exfiltrate data over HTTP isn't actually contained
+- The threat model for sandboxing 'model-generated code' and 'an autonomous agent with tool access' is the same problem at different scales, not two separate concerns
+
+Source: https://github.com/cwinter1/news/issues/332</itunes:summary>
+      <content:encoded><![CDATA[<p>Executing untrusted, model-generated code safely: Docker sandbox isolation techniques and the harder, more current version of the same problem -- micro-VMs and network egress filtering for local AI models with real tool access. Merges two topics that were independently describing the same isolation threat model 25 days apart.</p><p>- A Docker container alone is a weaker isolation boundary than a micro-VM -- the difference matters specifically once an agent can execute genuinely untrusted, model-generated code
+- Egress filtering (what a sandboxed process can reach on the network) is as important as filesystem isolation -- a sandboxed process that can still exfiltrate data over HTTP isn't actually contained
+- The threat model for sandboxing 'model-generated code' and 'an autonomous agent with tool access' is the same problem at different scales, not two separate concerns</p><p><a href="https://github.com/cwinter1/news/issues/332">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
