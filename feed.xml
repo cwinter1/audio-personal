@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 07:28:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:18:03 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3361,6 +3361,38 @@ Source: https://github.com/cwinter1/news/issues/332</itunes:summary>
       <content:encoded><![CDATA[<p>Executing untrusted, model-generated code safely: Docker sandbox isolation techniques and the harder, more current version of the same problem -- micro-VMs and network egress filtering for local AI models with real tool access. Merges two topics that were independently describing the same isolation threat model 25 days apart.</p><p>- A Docker container alone is a weaker isolation boundary than a micro-VM -- the difference matters specifically once an agent can execute genuinely untrusted, model-generated code
 - Egress filtering (what a sandboxed process can reach on the network) is as important as filesystem isolation -- a sandboxed process that can still exfiltrate data over HTTP isn't actually contained
 - The threat model for sandboxing 'model-generated code' and 'an autonomous agent with tool access' is the same problem at different scales, not two separate concerns</p><p><a href="https://github.com/cwinter1/news/issues/332">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🧪 Synthetic Data Curation for FinServ</title>
+      <itunes:title>🧪 Synthetic Data Curation for FinServ</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/333</link>
+      <guid isPermaLink="false">fde_2026-12-06_synthetic-data-curation-for-finserv.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>185</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:33:32</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-06_synthetic-data-curation-for-finserv.mp3" length="8046188" type="audio/mpeg" />
+      <description>This topic is about what feeds a dev/test environment before any real data does. In a regulated industry, testing a new pipeline against real claims or policy data carries real compliance risk -- realistic synthetic data lets engineering move fast without that exposure.
+
+- Realistic synthetic data needs correct statistical distributions, not just plausible-looking individual records
+- Referential integrity across synthetic tables (a synthetic claim referencing a synthetic policy) has to be maintained deliberately
+- Domain-specific generators (policy numbers, claim statuses, realistic date sequences) beat generic fake-data libraries for BFSI-specific fields
+- Synthetic data is a compliance control, not just a testing convenience -- it removes real-PII exposure from non-production environments entirely
+
+Source: https://github.com/cwinter1/news/issues/333</description>
+      <itunes:summary>This topic is about what feeds a dev/test environment before any real data does. In a regulated industry, testing a new pipeline against real claims or policy data carries real compliance risk -- realistic synthetic data lets engineering move fast without that exposure.
+
+- Realistic synthetic data needs correct statistical distributions, not just plausible-looking individual records
+- Referential integrity across synthetic tables (a synthetic claim referencing a synthetic policy) has to be maintained deliberately
+- Domain-specific generators (policy numbers, claim statuses, realistic date sequences) beat generic fake-data libraries for BFSI-specific fields
+- Synthetic data is a compliance control, not just a testing convenience -- it removes real-PII exposure from non-production environments entirely
+
+Source: https://github.com/cwinter1/news/issues/333</itunes:summary>
+      <content:encoded><![CDATA[<p>This topic is about what feeds a dev/test environment before any real data does. In a regulated industry, testing a new pipeline against real claims or policy data carries real compliance risk -- realistic synthetic data lets engineering move fast without that exposure.</p><p>- Realistic synthetic data needs correct statistical distributions, not just plausible-looking individual records
+- Referential integrity across synthetic tables (a synthetic claim referencing a synthetic policy) has to be maintained deliberately
+- Domain-specific generators (policy numbers, claim statuses, realistic date sequences) beat generic fake-data libraries for BFSI-specific fields
+- Synthetic data is a compliance control, not just a testing convenience -- it removes real-PII exposure from non-production environments entirely</p><p><a href="https://github.com/cwinter1/news/issues/333">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
