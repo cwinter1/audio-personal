@@ -1232,5 +1232,15 @@
     "duration_seconds": 786.8,
     "description": "Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.\n\n- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half\n- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute\n- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size\n- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance",
     "link": "https://github.com/cwinter1/news/issues/331"
+  },
+  {
+    "filename": "daily_2026-12-06_sandboxing-agentic-execution-micro-vms-egress-filtering.mp3",
+    "source": "daily",
+    "date": "2026-12-06",
+    "title": "🧱 Sandboxing Agentic Execution: Micro-VMs & Egress Filtering",
+    "size_bytes": 7917452,
+    "duration_seconds": 1979.3,
+    "description": "Executing untrusted, model-generated code safely: Docker sandbox isolation techniques and the harder, more current version of the same problem -- micro-VMs and network egress filtering for local AI models with real tool access. Merges two topics that were independently describing the same isolation threat model 25 days apart.\n\n- A Docker container alone is a weaker isolation boundary than a micro-VM -- the difference matters specifically once an agent can execute genuinely untrusted, model-generated code\n- Egress filtering (what a sandboxed process can reach on the network) is as important as filesystem isolation -- a sandboxed process that can still exfiltrate data over HTTP isn't actually contained\n- The threat model for sandboxing 'model-generated code' and 'an autonomous agent with tool access' is the same problem at different scales, not two separate concerns",
+    "link": "https://github.com/cwinter1/news/issues/332"
   }
 ]
