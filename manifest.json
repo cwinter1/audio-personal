@@ -1262,5 +1262,15 @@
     "duration_seconds": 1820.6,
     "description": "The forward-looking threat model is coordinated agent networks that can map vulnerabilities, write exploits, and execute attacks at a speed no human defense team can match in real time -- a genuine escalation from today's single-agent tooling.\n\n- Machine-speed attack execution compresses the traditional 'time to patch' window that defenders currently rely on\n- Coordinated sub-agent networks can parallelize reconnaissance and exploit development simultaneously\n- Defensive parity likely requires equally automated, agent-driven defense (see adversarial SOC topic above), not just faster humans\n- This is a speculative, forward-looking topic -- worth tracking, not yet a fully realized production threat",
     "link": "https://github.com/cwinter1/news/issues/334"
+  },
+  {
+    "filename": "fde_2026-12-07_incremental-embedding-updates.mp3",
+    "source": "fde",
+    "date": "2026-12-07",
+    "title": "🔄 Incremental Embedding Updates",
+    "size_bytes": 7643948,
+    "duration_seconds": 1910.9,
+    "description": "Weeks 01-07 built the index; this topic keeps it honest after that. A vector index is not a write-once artifact -- the documents behind it keep changing, and the embedding model behind it eventually changes too. Neither event is optional to handle.\n\n- Content-hash-based change detection is what tells you a document actually changed, not just that it was touched\n- Re-embedding on every model upgrade is expensive at scale -- a staleness/freshness gate lets you decide what's worth re-embedding now vs. later\n- Idempotent upsert (from Week 06's pattern) is what makes incremental updates safe to retry without corrupting the index\n- An embedding-model version is itself metadata worth tracking per vector, not an implicit assumption",
+    "link": "https://github.com/cwinter1/news/issues/335"
   }
 ]
