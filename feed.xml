@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 08:18:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:02:38 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3393,6 +3393,38 @@ Source: https://github.com/cwinter1/news/issues/333</itunes:summary>
 - Referential integrity across synthetic tables (a synthetic claim referencing a synthetic policy) has to be maintained deliberately
 - Domain-specific generators (policy numbers, claim statuses, realistic date sequences) beat generic fake-data libraries for BFSI-specific fields
 - Synthetic data is a compliance control, not just a testing convenience -- it removes real-PII exposure from non-production environments entirely</p><p><a href="https://github.com/cwinter1/news/issues/333">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🔮 2030 Cyber Horizon — Autonomous Exploit Engines</title>
+      <itunes:title>🔮 2030 Cyber Horizon — Autonomous Exploit Engines</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/334</link>
+      <guid isPermaLink="false">daily_2026-12-07_2030-cyber-horizon-autonomous-exploit-engines.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>186</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:21</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-07_2030-cyber-horizon-autonomous-exploit-engines.mp3" length="7282604" type="audio/mpeg" />
+      <description>The forward-looking threat model is coordinated agent networks that can map vulnerabilities, write exploits, and execute attacks at a speed no human defense team can match in real time -- a genuine escalation from today's single-agent tooling.
+
+- Machine-speed attack execution compresses the traditional 'time to patch' window that defenders currently rely on
+- Coordinated sub-agent networks can parallelize reconnaissance and exploit development simultaneously
+- Defensive parity likely requires equally automated, agent-driven defense (see adversarial SOC topic above), not just faster humans
+- This is a speculative, forward-looking topic -- worth tracking, not yet a fully realized production threat
+
+Source: https://github.com/cwinter1/news/issues/334</description>
+      <itunes:summary>The forward-looking threat model is coordinated agent networks that can map vulnerabilities, write exploits, and execute attacks at a speed no human defense team can match in real time -- a genuine escalation from today's single-agent tooling.
+
+- Machine-speed attack execution compresses the traditional 'time to patch' window that defenders currently rely on
+- Coordinated sub-agent networks can parallelize reconnaissance and exploit development simultaneously
+- Defensive parity likely requires equally automated, agent-driven defense (see adversarial SOC topic above), not just faster humans
+- This is a speculative, forward-looking topic -- worth tracking, not yet a fully realized production threat
+
+Source: https://github.com/cwinter1/news/issues/334</itunes:summary>
+      <content:encoded><![CDATA[<p>The forward-looking threat model is coordinated agent networks that can map vulnerabilities, write exploits, and execute attacks at a speed no human defense team can match in real time -- a genuine escalation from today's single-agent tooling.</p><p>- Machine-speed attack execution compresses the traditional 'time to patch' window that defenders currently rely on
+- Coordinated sub-agent networks can parallelize reconnaissance and exploit development simultaneously
+- Defensive parity likely requires equally automated, agent-driven defense (see adversarial SOC topic above), not just faster humans
+- This is a speculative, forward-looking topic -- worth tracking, not yet a fully realized production threat</p><p><a href="https://github.com/cwinter1/news/issues/334">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
