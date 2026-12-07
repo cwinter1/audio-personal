@@ -1252,5 +1252,15 @@
     "duration_seconds": 2011.5,
     "description": "This topic is about what feeds a dev/test environment before any real data does. In a regulated industry, testing a new pipeline against real claims or policy data carries real compliance risk -- realistic synthetic data lets engineering move fast without that exposure.\n\n- Realistic synthetic data needs correct statistical distributions, not just plausible-looking individual records\n- Referential integrity across synthetic tables (a synthetic claim referencing a synthetic policy) has to be maintained deliberately\n- Domain-specific generators (policy numbers, claim statuses, realistic date sequences) beat generic fake-data libraries for BFSI-specific fields\n- Synthetic data is a compliance control, not just a testing convenience -- it removes real-PII exposure from non-production environments entirely",
     "link": "https://github.com/cwinter1/news/issues/333"
+  },
+  {
+    "filename": "daily_2026-12-07_2030-cyber-horizon-autonomous-exploit-engines.mp3",
+    "source": "daily",
+    "date": "2026-12-07",
+    "title": "🔮 2030 Cyber Horizon — Autonomous Exploit Engines",
+    "size_bytes": 7282604,
+    "duration_seconds": 1820.6,
+    "description": "The forward-looking threat model is coordinated agent networks that can map vulnerabilities, write exploits, and execute attacks at a speed no human defense team can match in real time -- a genuine escalation from today's single-agent tooling.\n\n- Machine-speed attack execution compresses the traditional 'time to patch' window that defenders currently rely on\n- Coordinated sub-agent networks can parallelize reconnaissance and exploit development simultaneously\n- Defensive parity likely requires equally automated, agent-driven defense (see adversarial SOC topic above), not just faster humans\n- This is a speculative, forward-looking topic -- worth tracking, not yet a fully realized production threat",
+    "link": "https://github.com/cwinter1/news/issues/334"
   }
 ]
