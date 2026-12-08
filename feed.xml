@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 09:04:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:00:18 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3457,6 +3457,38 @@ Source: https://github.com/cwinter1/news/issues/335</itunes:summary>
 - Re-embedding on every model upgrade is expensive at scale -- a staleness/freshness gate lets you decide what's worth re-embedding now vs. later
 - Idempotent upsert (from Week 06's pattern) is what makes incremental updates safe to retry without corrupting the index
 - An embedding-model version is itself metadata worth tracking per vector, not an implicit assumption</p><p><a href="https://github.com/cwinter1/news/issues/335">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🔒 2030 Cyber Horizon — Post-Quantum Encryption Migration</title>
+      <itunes:title>🔒 2030 Cyber Horizon — Post-Quantum Encryption Migration</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/336</link>
+      <guid isPermaLink="false">daily_2026-12-08_2030-cyber-horizon-post-quantum-encryption-migration.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>188</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:36</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-08_2030-cyber-horizon-post-quantum-encryption-migration.mp3" length="7342988" type="audio/mpeg" />
+      <description>Adversaries are already harvesting encrypted data today to decrypt later once quantum computers can break RSA/ECC -- migrating pipelines and toolchains to post-quantum cryptographic standards now protects data that needs to stay confidential for years.
+
+- 'Harvest-now-decrypt-later' means today's encrypted data is already at risk, even if quantum computers aren't ready yet
+- NIST has published standardized post-quantum algorithms (e.g. ML-KEM, ML-DSA) as of 2024
+- Migration is gradual: hybrid schemes (classical + post-quantum together) are the practical near-term approach
+- Long-lived-sensitivity data (anything that must stay secret for 10+ years) is the highest-priority migration target
+
+Source: https://github.com/cwinter1/news/issues/336</description>
+      <itunes:summary>Adversaries are already harvesting encrypted data today to decrypt later once quantum computers can break RSA/ECC -- migrating pipelines and toolchains to post-quantum cryptographic standards now protects data that needs to stay confidential for years.
+
+- 'Harvest-now-decrypt-later' means today's encrypted data is already at risk, even if quantum computers aren't ready yet
+- NIST has published standardized post-quantum algorithms (e.g. ML-KEM, ML-DSA) as of 2024
+- Migration is gradual: hybrid schemes (classical + post-quantum together) are the practical near-term approach
+- Long-lived-sensitivity data (anything that must stay secret for 10+ years) is the highest-priority migration target
+
+Source: https://github.com/cwinter1/news/issues/336</itunes:summary>
+      <content:encoded><![CDATA[<p>Adversaries are already harvesting encrypted data today to decrypt later once quantum computers can break RSA/ECC -- migrating pipelines and toolchains to post-quantum cryptographic standards now protects data that needs to stay confidential for years.</p><p>- 'Harvest-now-decrypt-later' means today's encrypted data is already at risk, even if quantum computers aren't ready yet
+- NIST has published standardized post-quantum algorithms (e.g. ML-KEM, ML-DSA) as of 2024
+- Migration is gradual: hybrid schemes (classical + post-quantum together) are the practical near-term approach
+- Long-lived-sensitivity data (anything that must stay secret for 10+ years) is the highest-priority migration target</p><p><a href="https://github.com/cwinter1/news/issues/336">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
