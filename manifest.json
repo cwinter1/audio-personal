@@ -1282,5 +1282,15 @@
     "duration_seconds": 1835.7,
     "description": "Adversaries are already harvesting encrypted data today to decrypt later once quantum computers can break RSA/ECC -- migrating pipelines and toolchains to post-quantum cryptographic standards now protects data that needs to stay confidential for years.\n\n- 'Harvest-now-decrypt-later' means today's encrypted data is already at risk, even if quantum computers aren't ready yet\n- NIST has published standardized post-quantum algorithms (e.g. ML-KEM, ML-DSA) as of 2024\n- Migration is gradual: hybrid schemes (classical + post-quantum together) are the practical near-term approach\n- Long-lived-sensitivity data (anything that must stay secret for 10+ years) is the highest-priority migration target",
     "link": "https://github.com/cwinter1/news/issues/336"
+  },
+  {
+    "filename": "fde_2026-12-08_dataprep-pipeline-orchestration.mp3",
+    "source": "fde",
+    "date": "2026-12-08",
+    "title": "🕸️ DataPrep Pipeline Orchestration",
+    "size_bytes": 7501772,
+    "duration_seconds": 1875.4,
+    "description": "The previous topics each built one stage of a real DataPrep pipeline in isolation: parse a document, chunk it, decide when to re-embed it. This topic wires those stages together into one orchestrated pipeline and treats the orchestration itself as a first-class engineering problem, not just glue code.\n\n- DAG-based orchestration (the same pattern behind Airflow) makes a multi-stage pipeline's dependencies and retry behavior explicit\n- Idempotent task design (deterministic IDs, safe-to-retry writes) is what makes a pipeline recoverable after a partial failure, not just after a clean run\n- Each stage (parse, chunk, embed, upsert) should be independently retryable without re-running the whole pipeline from scratch\n- Orchestration failures need visibility -- a silently-stuck pipeline stage is worse than one that fails loudly",
+    "link": "https://github.com/cwinter1/news/issues/337"
   }
 ]
