@@ -1272,5 +1272,15 @@
     "duration_seconds": 1910.9,
     "description": "Weeks 01-07 built the index; this topic keeps it honest after that. A vector index is not a write-once artifact -- the documents behind it keep changing, and the embedding model behind it eventually changes too. Neither event is optional to handle.\n\n- Content-hash-based change detection is what tells you a document actually changed, not just that it was touched\n- Re-embedding on every model upgrade is expensive at scale -- a staleness/freshness gate lets you decide what's worth re-embedding now vs. later\n- Idempotent upsert (from Week 06's pattern) is what makes incremental updates safe to retry without corrupting the index\n- An embedding-model version is itself metadata worth tracking per vector, not an implicit assumption",
     "link": "https://github.com/cwinter1/news/issues/335"
+  },
+  {
+    "filename": "daily_2026-12-08_2030-cyber-horizon-post-quantum-encryption-migration.mp3",
+    "source": "daily",
+    "date": "2026-12-08",
+    "title": "🔒 2030 Cyber Horizon — Post-Quantum Encryption Migration",
+    "size_bytes": 7342988,
+    "duration_seconds": 1835.7,
+    "description": "Adversaries are already harvesting encrypted data today to decrypt later once quantum computers can break RSA/ECC -- migrating pipelines and toolchains to post-quantum cryptographic standards now protects data that needs to stay confidential for years.\n\n- 'Harvest-now-decrypt-later' means today's encrypted data is already at risk, even if quantum computers aren't ready yet\n- NIST has published standardized post-quantum algorithms (e.g. ML-KEM, ML-DSA) as of 2024\n- Migration is gradual: hybrid schemes (classical + post-quantum together) are the practical near-term approach\n- Long-lived-sensitivity data (anything that must stay secret for 10+ years) is the highest-priority migration target",
+    "link": "https://github.com/cwinter1/news/issues/336"
   }
 ]
