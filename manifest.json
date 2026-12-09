@@ -1302,5 +1302,15 @@
     "duration_seconds": 1847.1,
     "description": "A self-healing system closes the loop entirely: a monitoring agent detects anomalous behavior, spins up a sub-agent to draft a fix, runs the existing automated test suite against it, and deploys only if tests pass -- no human in the loop for routine issues.\n\n- The loop mirrors this repo's own QA-first discipline: detect -> propose fix -> test -> ship, just fully automated\n- Automated test-suite gating is what makes autonomous deployment safe enough to consider -- without it, this is far too risky\n- Scope matters: this pattern fits well-understood, well-tested routine failures, not novel or ambiguous incidents\n- A human review/approval gate for anything outside a narrow, pre-approved blast radius is still the responsible default",
     "link": "https://github.com/cwinter1/news/issues/338"
+  },
+  {
+    "filename": "fde_2026-12-09_dataprep-for-cobolmainframe-sourced-documents.mp3",
+    "source": "fde",
+    "date": "2026-12-09",
+    "title": "🖥️ DataPrep for COBOL/Mainframe-Sourced Documents",
+    "size_bytes": 7689356,
+    "duration_seconds": 1922.3,
+    "description": "Real BFSI DataPrep can't assume its input source is a reasonably modern document. A large share of core transaction and policy data in Israeli (and much real-world) FinServ still lives on COBOL mainframes -- this topic is about extracting usable data from that world into a modern pipeline.\n\n- Copybooks define fixed-width record layouts via byte offsets -- there's no self-describing schema, you parse against the copybook definition\n- EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error\n- COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently\n- This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry",
+    "link": "https://github.com/cwinter1/news/issues/339"
   }
 ]
