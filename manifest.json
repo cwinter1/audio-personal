@@ -1292,5 +1292,15 @@
     "duration_seconds": 1875.4,
     "description": "The previous topics each built one stage of a real DataPrep pipeline in isolation: parse a document, chunk it, decide when to re-embed it. This topic wires those stages together into one orchestrated pipeline and treats the orchestration itself as a first-class engineering problem, not just glue code.\n\n- DAG-based orchestration (the same pattern behind Airflow) makes a multi-stage pipeline's dependencies and retry behavior explicit\n- Idempotent task design (deterministic IDs, safe-to-retry writes) is what makes a pipeline recoverable after a partial failure, not just after a clean run\n- Each stage (parse, chunk, embed, upsert) should be independently retryable without re-running the whole pipeline from scratch\n- Orchestration failures need visibility -- a silently-stuck pipeline stage is worse than one that fails loudly",
     "link": "https://github.com/cwinter1/news/issues/337"
+  },
+  {
+    "filename": "daily_2026-12-09_self-healing-infrastructure-via-defensive-agent-swarms.mp3",
+    "source": "daily",
+    "date": "2026-12-09",
+    "title": "🔧 Self-Healing Infrastructure via Defensive Agent Swarms",
+    "size_bytes": 7388684,
+    "duration_seconds": 1847.1,
+    "description": "A self-healing system closes the loop entirely: a monitoring agent detects anomalous behavior, spins up a sub-agent to draft a fix, runs the existing automated test suite against it, and deploys only if tests pass -- no human in the loop for routine issues.\n\n- The loop mirrors this repo's own QA-first discipline: detect -> propose fix -> test -> ship, just fully automated\n- Automated test-suite gating is what makes autonomous deployment safe enough to consider -- without it, this is far too risky\n- Scope matters: this pattern fits well-understood, well-tested routine failures, not novel or ambiguous incidents\n- A human review/approval gate for anything outside a narrow, pre-approved blast radius is still the responsible default",
+    "link": "https://github.com/cwinter1/news/issues/338"
   }
 ]
