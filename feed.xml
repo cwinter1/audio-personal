@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 11:24:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:17:04 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3521,6 +3521,38 @@ Source: https://github.com/cwinter1/news/issues/337</itunes:summary>
 - Idempotent task design (deterministic IDs, safe-to-retry writes) is what makes a pipeline recoverable after a partial failure, not just after a clean run
 - Each stage (parse, chunk, embed, upsert) should be independently retryable without re-running the whole pipeline from scratch
 - Orchestration failures need visibility -- a silently-stuck pipeline stage is worse than one that fails loudly</p><p><a href="https://github.com/cwinter1/news/issues/337">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🔧 Self-Healing Infrastructure via Defensive Agent Swarms</title>
+      <itunes:title>🔧 Self-Healing Infrastructure via Defensive Agent Swarms</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/338</link>
+      <guid isPermaLink="false">daily_2026-12-09_self-healing-infrastructure-via-defensive-agent-swarms.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>190</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:47</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-09_self-healing-infrastructure-via-defensive-agent-swarms.mp3" length="7388684" type="audio/mpeg" />
+      <description>A self-healing system closes the loop entirely: a monitoring agent detects anomalous behavior, spins up a sub-agent to draft a fix, runs the existing automated test suite against it, and deploys only if tests pass -- no human in the loop for routine issues.
+
+- The loop mirrors this repo's own QA-first discipline: detect -&gt; propose fix -&gt; test -&gt; ship, just fully automated
+- Automated test-suite gating is what makes autonomous deployment safe enough to consider -- without it, this is far too risky
+- Scope matters: this pattern fits well-understood, well-tested routine failures, not novel or ambiguous incidents
+- A human review/approval gate for anything outside a narrow, pre-approved blast radius is still the responsible default
+
+Source: https://github.com/cwinter1/news/issues/338</description>
+      <itunes:summary>A self-healing system closes the loop entirely: a monitoring agent detects anomalous behavior, spins up a sub-agent to draft a fix, runs the existing automated test suite against it, and deploys only if tests pass -- no human in the loop for routine issues.
+
+- The loop mirrors this repo's own QA-first discipline: detect -&gt; propose fix -&gt; test -&gt; ship, just fully automated
+- Automated test-suite gating is what makes autonomous deployment safe enough to consider -- without it, this is far too risky
+- Scope matters: this pattern fits well-understood, well-tested routine failures, not novel or ambiguous incidents
+- A human review/approval gate for anything outside a narrow, pre-approved blast radius is still the responsible default
+
+Source: https://github.com/cwinter1/news/issues/338</itunes:summary>
+      <content:encoded><![CDATA[<p>A self-healing system closes the loop entirely: a monitoring agent detects anomalous behavior, spins up a sub-agent to draft a fix, runs the existing automated test suite against it, and deploys only if tests pass -- no human in the loop for routine issues.</p><p>- The loop mirrors this repo's own QA-first discipline: detect -&gt; propose fix -&gt; test -&gt; ship, just fully automated
+- Automated test-suite gating is what makes autonomous deployment safe enough to consider -- without it, this is far too risky
+- Scope matters: this pattern fits well-understood, well-tested routine failures, not novel or ambiguous incidents
+- A human review/approval gate for anything outside a narrow, pre-approved blast radius is still the responsible default</p><p><a href="https://github.com/cwinter1/news/issues/338">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
