@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 12:09:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:00:40 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3585,6 +3585,41 @@ Source: https://github.com/cwinter1/news/issues/339</itunes:summary>
 - EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error
 - COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently
 - This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry</p><p><a href="https://github.com/cwinter1/news/issues/339">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🕵️ PII Masking with Presidio</title>
+      <itunes:title>🕵️ PII Masking with Presidio</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/341</link>
+      <guid isPermaLink="false">fde_2026-12-10_pii-masking-with-presidio.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>192</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:07:42</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-10_pii-masking-with-presidio.mp3" length="2771568" type="audio/mpeg" />
+      <description>Every prior DataPrep stage moved raw claim text around without once asking what was in it. This topic closes that gap: detecting and masking PII before text gets embedded, with a fail-closed gate proven against real precision/recall numbers rather than trusted blindly.
+
+- Regex alone is not a masking strategy -- named-entity recognition (NER) catches what regex misses, and vice versa; you need both
+- Custom recognizers (with checksum validation, context-word score uplift) are needed for region-specific identifiers standard models don't cover
+- Reversible anonymization (hash/encrypt with key custody) vs. irreversible masking is a real design decision with real compliance implications
+- A fail-closed gate -- refuse to embed if masking confidence is too low, rather than embed anyway -- is what makes this a real control, not a best-effort filter
+- Over-masking has a measurable retrieval-quality cost -- precision/recall on the masking gate itself needs to be measured, not assumed
+
+Source: https://github.com/cwinter1/news/issues/341</description>
+      <itunes:summary>Every prior DataPrep stage moved raw claim text around without once asking what was in it. This topic closes that gap: detecting and masking PII before text gets embedded, with a fail-closed gate proven against real precision/recall numbers rather than trusted blindly.
+
+- Regex alone is not a masking strategy -- named-entity recognition (NER) catches what regex misses, and vice versa; you need both
+- Custom recognizers (with checksum validation, context-word score uplift) are needed for region-specific identifiers standard models don't cover
+- Reversible anonymization (hash/encrypt with key custody) vs. irreversible masking is a real design decision with real compliance implications
+- A fail-closed gate -- refuse to embed if masking confidence is too low, rather than embed anyway -- is what makes this a real control, not a best-effort filter
+- Over-masking has a measurable retrieval-quality cost -- precision/recall on the masking gate itself needs to be measured, not assumed
+
+Source: https://github.com/cwinter1/news/issues/341</itunes:summary>
+      <content:encoded><![CDATA[<p>Every prior DataPrep stage moved raw claim text around without once asking what was in it. This topic closes that gap: detecting and masking PII before text gets embedded, with a fail-closed gate proven against real precision/recall numbers rather than trusted blindly.</p><p>- Regex alone is not a masking strategy -- named-entity recognition (NER) catches what regex misses, and vice versa; you need both
+- Custom recognizers (with checksum validation, context-word score uplift) are needed for region-specific identifiers standard models don't cover
+- Reversible anonymization (hash/encrypt with key custody) vs. irreversible masking is a real design decision with real compliance implications
+- A fail-closed gate -- refuse to embed if masking confidence is too low, rather than embed anyway -- is what makes this a real control, not a best-effort filter
+- Over-masking has a measurable retrieval-quality cost -- precision/recall on the masking gate itself needs to be measured, not assumed</p><p><a href="https://github.com/cwinter1/news/issues/341">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
