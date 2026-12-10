@@ -1312,5 +1312,15 @@
     "duration_seconds": 1922.3,
     "description": "Real BFSI DataPrep can't assume its input source is a reasonably modern document. A large share of core transaction and policy data in Israeli (and much real-world) FinServ still lives on COBOL mainframes -- this topic is about extracting usable data from that world into a modern pipeline.\n\n- Copybooks define fixed-width record layouts via byte offsets -- there's no self-describing schema, you parse against the copybook definition\n- EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error\n- COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently\n- This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry",
     "link": "https://github.com/cwinter1/news/issues/339"
+  },
+  {
+    "filename": "fde_2026-12-10_pii-masking-with-presidio.mp3",
+    "source": "fde",
+    "date": "2026-12-10",
+    "title": "🕵️ PII Masking with Presidio",
+    "size_bytes": 2771568,
+    "duration_seconds": 461.9,
+    "description": "Every prior DataPrep stage moved raw claim text around without once asking what was in it. This topic closes that gap: detecting and masking PII before text gets embedded, with a fail-closed gate proven against real precision/recall numbers rather than trusted blindly.\n\n- Regex alone is not a masking strategy -- named-entity recognition (NER) catches what regex misses, and vice versa; you need both\n- Custom recognizers (with checksum validation, context-word score uplift) are needed for region-specific identifiers standard models don't cover\n- Reversible anonymization (hash/encrypt with key custody) vs. irreversible masking is a real design decision with real compliance implications\n- A fail-closed gate -- refuse to embed if masking confidence is too low, rather than embed anyway -- is what makes this a real control, not a best-effort filter\n- Over-masking has a measurable retrieval-quality cost -- precision/recall on the masking gate itself needs to be measured, not assumed",
+    "link": "https://github.com/cwinter1/news/issues/341"
   }
 ]
