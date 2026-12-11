@@ -1332,5 +1332,15 @@
     "duration_seconds": 1771.6,
     "description": "`git fetch` updates FETCH_HEAD immediately but remote-tracking refs (origin/HEAD) only via an explicit `git remote set-head`. Understanding this distinction -- plus how a rejected push signals a genuine race -- explains a whole class of 'it worked locally' git bugs.\n\n- FETCH_HEAD reflects exactly what was just fetched; origin/HEAD can be stale immediately after a fetch\n- A rejected `git push` (non-fast-forward) is the real signal that a concurrent write landed first -- this is what a git-based atomic lock relies on\n- A rebase replaying a commit that adds a file the new base already has (with different content) produces an add/add conflict, not a clean apply",
     "link": "https://github.com/cwinter1/news/issues/342"
+  },
+  {
+    "filename": "fde_2026-12-11_vector-search-fundamentals-why-exact-k-nn-doesnt-scale.mp3",
+    "source": "fde",
+    "date": "2026-12-11",
+    "title": "🔍 Vector Search Fundamentals: Why Exact k-NN Doesn't Scale",
+    "size_bytes": 7671404,
+    "duration_seconds": 1917.8,
+    "description": "The foundational concept behind every production RAG/retrieval system in fintech and insurance: why comparing a query embedding against every stored vector (exact k-nearest-neighbor search) works fine for a handful of records but breaks down completely at the scale of a bank's transaction history or an insurer's claims archive, and what approximate nearest-neighbor (ANN) search trades away to fix that.\n\n- Cosine similarity vs. Euclidean distance: when each is the right metric for text embeddings\n- Brute-force k-NN is O(n) per query -- fine for thousands of records, impossible at millions\n- HNSW's core idea: a layered graph of 'highways' and fine-grained links that gives sub-linear query time\n- Approximate search trades a small, tunable recall loss for massive speed at scale -- this is a deliberate engineering tradeoff, not a bug\n- This is the first building block of the FDE_Fintech_Insurance track's Real-Time Vector Infrastructure phase -- pgvector, Milvus/Qdrant, and HNSW tuning all build on this",
+    "link": "https://github.com/cwinter1/news/issues/343"
   }
 ]
