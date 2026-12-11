@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 15:08:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:57:14 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3649,6 +3649,41 @@ Source: https://github.com/cwinter1/news/issues/342</itunes:summary>
       <content:encoded><![CDATA[<p>`git fetch` updates FETCH_HEAD immediately but remote-tracking refs (origin/HEAD) only via an explicit `git remote set-head`. Understanding this distinction -- plus how a rejected push signals a genuine race -- explains a whole class of 'it worked locally' git bugs.</p><p>- FETCH_HEAD reflects exactly what was just fetched; origin/HEAD can be stale immediately after a fetch
 - A rejected `git push` (non-fast-forward) is the real signal that a concurrent write landed first -- this is what a git-based atomic lock relies on
 - A rebase replaying a commit that adds a file the new base already has (with different content) produces an add/add conflict, not a clean apply</p><p><a href="https://github.com/cwinter1/news/issues/342">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🔍 Vector Search Fundamentals: Why Exact k-NN Doesn't Scale</title>
+      <itunes:title>🔍 Vector Search Fundamentals: Why Exact k-NN Doesn't Scale</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/343</link>
+      <guid isPermaLink="false">fde_2026-12-11_vector-search-fundamentals-why-exact-k-nn-doesnt-scale.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>194</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:31:58</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-11_vector-search-fundamentals-why-exact-k-nn-doesnt-scale.mp3" length="7671404" type="audio/mpeg" />
+      <description>The foundational concept behind every production RAG/retrieval system in fintech and insurance: why comparing a query embedding against every stored vector (exact k-nearest-neighbor search) works fine for a handful of records but breaks down completely at the scale of a bank's transaction history or an insurer's claims archive, and what approximate nearest-neighbor (ANN) search trades away to fix that.
+
+- Cosine similarity vs. Euclidean distance: when each is the right metric for text embeddings
+- Brute-force k-NN is O(n) per query -- fine for thousands of records, impossible at millions
+- HNSW's core idea: a layered graph of 'highways' and fine-grained links that gives sub-linear query time
+- Approximate search trades a small, tunable recall loss for massive speed at scale -- this is a deliberate engineering tradeoff, not a bug
+- This is the first building block of the FDE_Fintech_Insurance track's Real-Time Vector Infrastructure phase -- pgvector, Milvus/Qdrant, and HNSW tuning all build on this
+
+Source: https://github.com/cwinter1/news/issues/343</description>
+      <itunes:summary>The foundational concept behind every production RAG/retrieval system in fintech and insurance: why comparing a query embedding against every stored vector (exact k-nearest-neighbor search) works fine for a handful of records but breaks down completely at the scale of a bank's transaction history or an insurer's claims archive, and what approximate nearest-neighbor (ANN) search trades away to fix that.
+
+- Cosine similarity vs. Euclidean distance: when each is the right metric for text embeddings
+- Brute-force k-NN is O(n) per query -- fine for thousands of records, impossible at millions
+- HNSW's core idea: a layered graph of 'highways' and fine-grained links that gives sub-linear query time
+- Approximate search trades a small, tunable recall loss for massive speed at scale -- this is a deliberate engineering tradeoff, not a bug
+- This is the first building block of the FDE_Fintech_Insurance track's Real-Time Vector Infrastructure phase -- pgvector, Milvus/Qdrant, and HNSW tuning all build on this
+
+Source: https://github.com/cwinter1/news/issues/343</itunes:summary>
+      <content:encoded><![CDATA[<p>The foundational concept behind every production RAG/retrieval system in fintech and insurance: why comparing a query embedding against every stored vector (exact k-nearest-neighbor search) works fine for a handful of records but breaks down completely at the scale of a bank's transaction history or an insurer's claims archive, and what approximate nearest-neighbor (ANN) search trades away to fix that.</p><p>- Cosine similarity vs. Euclidean distance: when each is the right metric for text embeddings
+- Brute-force k-NN is O(n) per query -- fine for thousands of records, impossible at millions
+- HNSW's core idea: a layered graph of 'highways' and fine-grained links that gives sub-linear query time
+- Approximate search trades a small, tunable recall loss for massive speed at scale -- this is a deliberate engineering tradeoff, not a bug
+- This is the first building block of the FDE_Fintech_Insurance track's Real-Time Vector Infrastructure phase -- pgvector, Milvus/Qdrant, and HNSW tuning all build on this</p><p><a href="https://github.com/cwinter1/news/issues/343">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
