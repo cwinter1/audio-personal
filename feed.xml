@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Fri, 11 Dec 2026 15:57:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:55:22 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3684,6 +3684,35 @@ Source: https://github.com/cwinter1/news/issues/343</itunes:summary>
 - HNSW's core idea: a layered graph of 'highways' and fine-grained links that gives sub-linear query time
 - Approximate search trades a small, tunable recall loss for massive speed at scale -- this is a deliberate engineering tradeoff, not a bug
 - This is the first building block of the FDE_Fintech_Insurance track's Real-Time Vector Infrastructure phase -- pgvector, Milvus/Qdrant, and HNSW tuning all build on this</p><p><a href="https://github.com/cwinter1/news/issues/343">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 📋 Blameless Postmortems &amp; Engineering Decision Logs</title>
+      <itunes:title>📋 Blameless Postmortems &amp; Engineering Decision Logs</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/344</link>
+      <guid isPermaLink="false">daily_2026-12-12_blameless-postmortems-engineering-decision-logs.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>195</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:12:37</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-12_blameless-postmortems-engineering-decision-logs.mp3" length="4541472" type="audio/mpeg" />
+      <description>A blameless postmortem asks what about the system allowed a failure, not who caused it -- which is what actually produces honest timelines and real corrective actions instead of defensive ones.
+
+- A good postmortem reconstructs the timeline factually before assigning any 'why', so root-causing isn't biased by an early guess
+- 5-whys pushes past the first plausible explanation to the systemic one
+- A running decision log (what changed, why, what broke) is a lightweight, continuous version of the same discipline
+
+Source: https://github.com/cwinter1/news/issues/344</description>
+      <itunes:summary>A blameless postmortem asks what about the system allowed a failure, not who caused it -- which is what actually produces honest timelines and real corrective actions instead of defensive ones.
+
+- A good postmortem reconstructs the timeline factually before assigning any 'why', so root-causing isn't biased by an early guess
+- 5-whys pushes past the first plausible explanation to the systemic one
+- A running decision log (what changed, why, what broke) is a lightweight, continuous version of the same discipline
+
+Source: https://github.com/cwinter1/news/issues/344</itunes:summary>
+      <content:encoded><![CDATA[<p>A blameless postmortem asks what about the system allowed a failure, not who caused it -- which is what actually produces honest timelines and real corrective actions instead of defensive ones.</p><p>- A good postmortem reconstructs the timeline factually before assigning any 'why', so root-causing isn't biased by an early guess
+- 5-whys pushes past the first plausible explanation to the systemic one
+- A running decision log (what changed, why, what broke) is a lightweight, continuous version of the same discipline</p><p><a href="https://github.com/cwinter1/news/issues/344">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
