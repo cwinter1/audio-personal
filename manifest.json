@@ -1362,5 +1362,15 @@
     "duration_seconds": 1798.2,
     "description": "Week 01 established why approximate nearest-neighbor search beats brute-force k-NN at scale; this topic is where that theory becomes an operational Postgres decision. pgvector gives you two real indexing strategies -- HNSW and IVFFlat -- with genuinely different build-cost, memory, and operational tradeoffs, plus a whole class of correctness bugs that only show up when a similarity query gets combined with an ordinary SQL WHERE filter (claim status, line of business, effective date) the way every real BFSI query does.\n\n- vector/halfvec/sparsevec storage cost is a real capacity-planning number, not an afterthought -- a 5M-row table of 1536-dim vectors is ~28.65 GB in vector(1536) vs. ~14.34 GB in halfvec(1536)\n- HNSW needs no 'data must exist before building' precondition and no lists tuning; IVFFlat needs both, via a two-regime heuristic (rows/1000 up to 1M rows, then sqrt(rows))\n- Post-filtering a top-k ANN result by a SQL predicate can silently return far fewer rows than requested when the predicate is selective -- pre-filtering (filter-then-rank) is the fix, and hnsw.iterative_scan is pgvector's built-in recovery mechanism for this\n- The index is only used for ORDER BY embedding <=> $1 LIMIT k -- dropping LIMIT (a common ORM footgun) silently falls back to a full sequential scan and sort, and EXPLAIN (ANALYZE, BUFFERS) is how you prove it either way\n- The HNSW-vs-IVFFlat choice is also a real capability difference, not just a tuning knob: IVFFlat has no sparsevec_* or vect",
     "link": "https://github.com/cwinter1/news/issues/345"
+  },
+  {
+    "filename": "daily_2026-12-13_testing-concurrent-race-prone-code.mp3",
+    "source": "daily",
+    "date": "2026-12-13",
+    "title": "🧪 Testing Concurrent & Race-Prone Code",
+    "size_bytes": 4538448,
+    "duration_seconds": 756.4,
+    "description": "A real race condition is nearly impossible to reproduce on demand. Testing it deterministically means mocking the underlying calls (subprocess, network, filesystem) to force the exact losing-branch outcome, rather than trying to trigger a live race.\n\n- A test that asserts against a real subprocess/git call is flaky by construction; mocking the call lets you force any specific outcome\n- The most valuable concurrency test is often the losing-race branch, since it's the one nobody sees happen in normal development\n- Today's regression test for the lost-race git reset is a direct example of this pattern",
+    "link": "https://github.com/cwinter1/news/issues/346"
   }
 ]
