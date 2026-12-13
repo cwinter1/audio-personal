@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 13:27:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:03:43 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3777,6 +3777,38 @@ Source: https://github.com/cwinter1/news/issues/346</itunes:summary>
       <content:encoded><![CDATA[<p>A real race condition is nearly impossible to reproduce on demand. Testing it deterministically means mocking the underlying calls (subprocess, network, filesystem) to force the exact losing-branch outcome, rather than trying to trigger a live race.</p><p>- A test that asserts against a real subprocess/git call is flaky by construction; mocking the call lets you force any specific outcome
 - The most valuable concurrency test is often the losing-race branch, since it's the one nobody sees happen in normal development
 - Today's regression test for the lost-race git reset is a direct example of this pattern</p><p><a href="https://github.com/cwinter1/news/issues/346">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🧭 Milvus &amp; Qdrant: What a Dedicated Vector Store Buys You</title>
+      <itunes:title>🧭 Milvus &amp; Qdrant: What a Dedicated Vector Store Buys You</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/347</link>
+      <guid isPermaLink="false">fde_2026-12-13_milvus-qdrant-what-a-dedicated-vector-store-buys-you.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>198</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:16:56</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-13_milvus-qdrant-what-a-dedicated-vector-store-buys-you.mp3" length="6097680" type="audio/mpeg" />
+      <description>Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.
+
+- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer
+- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
+- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
+- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default
+
+Source: https://github.com/cwinter1/news/issues/347</description>
+      <itunes:summary>Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.
+
+- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer
+- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
+- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
+- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default
+
+Source: https://github.com/cwinter1/news/issues/347</itunes:summary>
+      <content:encoded><![CDATA[<p>Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.</p><p>- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer
+- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
+- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
+- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default</p><p><a href="https://github.com/cwinter1/news/issues/347">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
