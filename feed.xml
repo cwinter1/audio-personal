@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sat, 12 Dec 2026 15:16:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:27:02 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3748,6 +3748,35 @@ Source: https://github.com/cwinter1/news/issues/345</itunes:summary>
 - Post-filtering a top-k ANN result by a SQL predicate can silently return far fewer rows than requested when the predicate is selective -- pre-filtering (filter-then-rank) is the fix, and hnsw.iterative_scan is pgvector's built-in recovery mechanism for this
 - The index is only used for ORDER BY embedding &lt;=&gt; $1 LIMIT k -- dropping LIMIT (a common ORM footgun) silently falls back to a full sequential scan and sort, and EXPLAIN (ANALYZE, BUFFERS) is how you prove it either way
 - The HNSW-vs-IVFFlat choice is also a real capability difference, not just a tuning knob: IVFFlat has no sparsevec_* or vect</p><p><a href="https://github.com/cwinter1/news/issues/345">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🧪 Testing Concurrent &amp; Race-Prone Code</title>
+      <itunes:title>🧪 Testing Concurrent &amp; Race-Prone Code</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/346</link>
+      <guid isPermaLink="false">daily_2026-12-13_testing-concurrent-race-prone-code.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>197</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:12:36</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-13_testing-concurrent-race-prone-code.mp3" length="4538448" type="audio/mpeg" />
+      <description>A real race condition is nearly impossible to reproduce on demand. Testing it deterministically means mocking the underlying calls (subprocess, network, filesystem) to force the exact losing-branch outcome, rather than trying to trigger a live race.
+
+- A test that asserts against a real subprocess/git call is flaky by construction; mocking the call lets you force any specific outcome
+- The most valuable concurrency test is often the losing-race branch, since it's the one nobody sees happen in normal development
+- Today's regression test for the lost-race git reset is a direct example of this pattern
+
+Source: https://github.com/cwinter1/news/issues/346</description>
+      <itunes:summary>A real race condition is nearly impossible to reproduce on demand. Testing it deterministically means mocking the underlying calls (subprocess, network, filesystem) to force the exact losing-branch outcome, rather than trying to trigger a live race.
+
+- A test that asserts against a real subprocess/git call is flaky by construction; mocking the call lets you force any specific outcome
+- The most valuable concurrency test is often the losing-race branch, since it's the one nobody sees happen in normal development
+- Today's regression test for the lost-race git reset is a direct example of this pattern
+
+Source: https://github.com/cwinter1/news/issues/346</itunes:summary>
+      <content:encoded><![CDATA[<p>A real race condition is nearly impossible to reproduce on demand. Testing it deterministically means mocking the underlying calls (subprocess, network, filesystem) to force the exact losing-branch outcome, rather than trying to trigger a live race.</p><p>- A test that asserts against a real subprocess/git call is flaky by construction; mocking the call lets you force any specific outcome
+- The most valuable concurrency test is often the losing-race branch, since it's the one nobody sees happen in normal development
+- Today's regression test for the lost-race git reset is a direct example of this pattern</p><p><a href="https://github.com/cwinter1/news/issues/346">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
