@@ -1392,5 +1392,15 @@
     "duration_seconds": 694.7,
     "description": "An SLO (service-level objective) converts a vague reliability goal into a number you can actually track. The error budget it implies -- how much unreliability is acceptable before shipping freezes -- is what makes reliability a tradeoff decision instead of an unlimited demand.\n\n- An SLO only matters if it's tied to something users actually notice, not an easy-to-hit vanity metric\n- An error budget reframes 'reliability vs. velocity' as a quantified tradeoff, not a permanent conflict\n- Good on-call practice (clear escalation, blameless review) is what keeps SLOs sustainable long-term",
     "link": "https://github.com/cwinter1/news/issues/348"
+  },
+  {
+    "filename": "fde_2026-12-14_hnswivf-pq-tuning-deep-dive.mp3",
+    "source": "fde",
+    "date": "2026-12-14",
+    "title": "🎛️ HNSW/IVF-PQ Tuning Deep Dive",
+    "size_bytes": 5581872,
+    "duration_seconds": 930.3,
+    "description": "Weeks 01-03 named the parameters a vector index exposes without turning any of them. This topic turns them, on a from-scratch HNSW build, to see directly what each one trades between recall, query latency, and index memory footprint -- not from documentation, but from measurement.\n\n- M controls graph connectivity -- higher M improves recall but grows the index and slows builds\n- ef_construction affects build-time graph quality; ef_search is the query-time recall/latency knob you tune independently\n- IVF-PQ's nlist/nprobe pair trades memory (via product quantization) against recall differently than HNSW does\n- There's no universal 'right' setting -- the correct values depend on your own recall target and latency budget, found by measuring, not guessing",
+    "link": "https://github.com/cwinter1/news/issues/349"
   }
 ]
