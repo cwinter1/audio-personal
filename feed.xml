@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 13 Dec 2026 14:03:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:10:00 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3809,6 +3809,35 @@ Source: https://github.com/cwinter1/news/issues/347</itunes:summary>
 - That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth
 - Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs
 - Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default</p><p><a href="https://github.com/cwinter1/news/issues/347">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🚨 SRE Fundamentals: SLOs, Error Budgets &amp; On-Call</title>
+      <itunes:title>🚨 SRE Fundamentals: SLOs, Error Budgets &amp; On-Call</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/348</link>
+      <guid isPermaLink="false">daily_2026-12-14_sre-fundamentals-slos-error-budgets-on-call.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>199</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:11:35</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-14_sre-fundamentals-slos-error-budgets-on-call.mp3" length="4167936" type="audio/mpeg" />
+      <description>An SLO (service-level objective) converts a vague reliability goal into a number you can actually track. The error budget it implies -- how much unreliability is acceptable before shipping freezes -- is what makes reliability a tradeoff decision instead of an unlimited demand.
+
+- An SLO only matters if it's tied to something users actually notice, not an easy-to-hit vanity metric
+- An error budget reframes 'reliability vs. velocity' as a quantified tradeoff, not a permanent conflict
+- Good on-call practice (clear escalation, blameless review) is what keeps SLOs sustainable long-term
+
+Source: https://github.com/cwinter1/news/issues/348</description>
+      <itunes:summary>An SLO (service-level objective) converts a vague reliability goal into a number you can actually track. The error budget it implies -- how much unreliability is acceptable before shipping freezes -- is what makes reliability a tradeoff decision instead of an unlimited demand.
+
+- An SLO only matters if it's tied to something users actually notice, not an easy-to-hit vanity metric
+- An error budget reframes 'reliability vs. velocity' as a quantified tradeoff, not a permanent conflict
+- Good on-call practice (clear escalation, blameless review) is what keeps SLOs sustainable long-term
+
+Source: https://github.com/cwinter1/news/issues/348</itunes:summary>
+      <content:encoded><![CDATA[<p>An SLO (service-level objective) converts a vague reliability goal into a number you can actually track. The error budget it implies -- how much unreliability is acceptable before shipping freezes -- is what makes reliability a tradeoff decision instead of an unlimited demand.</p><p>- An SLO only matters if it's tied to something users actually notice, not an easy-to-hit vanity metric
+- An error budget reframes 'reliability vs. velocity' as a quantified tradeoff, not a permanent conflict
+- Good on-call practice (clear escalation, blameless review) is what keeps SLOs sustainable long-term</p><p><a href="https://github.com/cwinter1/news/issues/348">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
