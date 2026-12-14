@@ -1382,5 +1382,15 @@
     "duration_seconds": 1016.3,
     "description": "Week 02 left you with vector search working inside Postgres, which is the right place to start and where most BFSI teams should stay. This topic is about the other side of that decision: what a dedicated vector store (Milvus, Qdrant) actually buys you over pgvector, what it charges you in operational complexity, and when the tradeoff is worth it.\n\n- Dedicated vector stores separate storage/indexing from your transactional database -- real horizontal scaling pgvector doesn't offer\n- That separation is also the cost: a second system to run, secure, and keep consistent with your source of truth\n- Milvus and Qdrant expose the same HNSW/IVF parameter surfaces Weeks 01-02 introduced, just with different operational knobs\n- Most BFSI query patterns (ANN + metadata filter on a claim/policy field) work fine in Postgres -- the decision to leave it should be evidence-driven, not default",
     "link": "https://github.com/cwinter1/news/issues/347"
+  },
+  {
+    "filename": "daily_2026-12-14_sre-fundamentals-slos-error-budgets-on-call.mp3",
+    "source": "daily",
+    "date": "2026-12-14",
+    "title": "🚨 SRE Fundamentals: SLOs, Error Budgets & On-Call",
+    "size_bytes": 4167936,
+    "duration_seconds": 694.7,
+    "description": "An SLO (service-level objective) converts a vague reliability goal into a number you can actually track. The error budget it implies -- how much unreliability is acceptable before shipping freezes -- is what makes reliability a tradeoff decision instead of an unlimited demand.\n\n- An SLO only matters if it's tied to something users actually notice, not an easy-to-hit vanity metric\n- An error budget reframes 'reliability vs. velocity' as a quantified tradeoff, not a permanent conflict\n- Good on-call practice (clear escalation, blameless review) is what keeps SLOs sustainable long-term",
+    "link": "https://github.com/cwinter1/news/issues/348"
   }
 ]
