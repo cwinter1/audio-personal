@@ -1412,5 +1412,15 @@
     "duration_seconds": 1801.1,
     "description": "An ADR captures the context and reasoning behind a decision at the moment it's made -- so six months later, nobody has to reconstruct 'why did we do it this way' from memory or git archaeology.\n\n- An ADR's value is almost entirely in the 'why' and the alternatives considered, not the decision itself\n- A short, consistent ADR template beats a long freeform one -- consistency is what makes a backlog of them actually searchable\n- This project's own CLAUDE.md decision log is an unusually detailed, continuous version of the same idea",
     "link": "https://github.com/cwinter1/news/issues/350"
+  },
+  {
+    "filename": "fde_2026-12-15_bm25-hybrid-search-when-vector-search-isnt-the-right-tool.mp3",
+    "source": "fde",
+    "date": "2026-12-15",
+    "title": "🔤 BM25 Hybrid Search: When Vector Search Isn't the Right Tool",
+    "size_bytes": 7490156,
+    "duration_seconds": 1872.5,
+    "description": "Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.\n\n- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together\n- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups\n- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend\n- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes",
+    "link": "https://github.com/cwinter1/news/issues/351"
   }
 ]
