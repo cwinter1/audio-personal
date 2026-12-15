@@ -1402,5 +1402,15 @@
     "duration_seconds": 930.3,
     "description": "Weeks 01-03 named the parameters a vector index exposes without turning any of them. This topic turns them, on a from-scratch HNSW build, to see directly what each one trades between recall, query latency, and index memory footprint -- not from documentation, but from measurement.\n\n- M controls graph connectivity -- higher M improves recall but grows the index and slows builds\n- ef_construction affects build-time graph quality; ef_search is the query-time recall/latency knob you tune independently\n- IVF-PQ's nlist/nprobe pair trades memory (via product quantization) against recall differently than HNSW does\n- There's no universal 'right' setting -- the correct values depend on your own recall target and latency budget, found by measuring, not guessing",
     "link": "https://github.com/cwinter1/news/issues/349"
+  },
+  {
+    "filename": "daily_2026-12-15_architecture-decision-records-adrs-as-a-practice.mp3",
+    "source": "daily",
+    "date": "2026-12-15",
+    "title": "📝 Architecture Decision Records (ADRs) as a Practice",
+    "size_bytes": 7204556,
+    "duration_seconds": 1801.1,
+    "description": "An ADR captures the context and reasoning behind a decision at the moment it's made -- so six months later, nobody has to reconstruct 'why did we do it this way' from memory or git archaeology.\n\n- An ADR's value is almost entirely in the 'why' and the alternatives considered, not the decision itself\n- A short, consistent ADR template beats a long freeform one -- consistency is what makes a backlog of them actually searchable\n- This project's own CLAUDE.md decision log is an unusually detailed, continuous version of the same idea",
+    "link": "https://github.com/cwinter1/news/issues/350"
   }
 ]
