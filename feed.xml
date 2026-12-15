@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 15:06:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:36:47 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3870,6 +3870,35 @@ Source: https://github.com/cwinter1/news/issues/349</itunes:summary>
 - ef_construction affects build-time graph quality; ef_search is the query-time recall/latency knob you tune independently
 - IVF-PQ's nlist/nprobe pair trades memory (via product quantization) against recall differently than HNSW does
 - There's no universal 'right' setting -- the correct values depend on your own recall target and latency budget, found by measuring, not guessing</p><p><a href="https://github.com/cwinter1/news/issues/349">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 📝 Architecture Decision Records (ADRs) as a Practice</title>
+      <itunes:title>📝 Architecture Decision Records (ADRs) as a Practice</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/350</link>
+      <guid isPermaLink="false">daily_2026-12-15_architecture-decision-records-adrs-as-a-practice.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>201</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:01</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-15_architecture-decision-records-adrs-as-a-practice.mp3" length="7204556" type="audio/mpeg" />
+      <description>An ADR captures the context and reasoning behind a decision at the moment it's made -- so six months later, nobody has to reconstruct 'why did we do it this way' from memory or git archaeology.
+
+- An ADR's value is almost entirely in the 'why' and the alternatives considered, not the decision itself
+- A short, consistent ADR template beats a long freeform one -- consistency is what makes a backlog of them actually searchable
+- This project's own CLAUDE.md decision log is an unusually detailed, continuous version of the same idea
+
+Source: https://github.com/cwinter1/news/issues/350</description>
+      <itunes:summary>An ADR captures the context and reasoning behind a decision at the moment it's made -- so six months later, nobody has to reconstruct 'why did we do it this way' from memory or git archaeology.
+
+- An ADR's value is almost entirely in the 'why' and the alternatives considered, not the decision itself
+- A short, consistent ADR template beats a long freeform one -- consistency is what makes a backlog of them actually searchable
+- This project's own CLAUDE.md decision log is an unusually detailed, continuous version of the same idea
+
+Source: https://github.com/cwinter1/news/issues/350</itunes:summary>
+      <content:encoded><![CDATA[<p>An ADR captures the context and reasoning behind a decision at the moment it's made -- so six months later, nobody has to reconstruct 'why did we do it this way' from memory or git archaeology.</p><p>- An ADR's value is almost entirely in the 'why' and the alternatives considered, not the decision itself
+- A short, consistent ADR template beats a long freeform one -- consistency is what makes a backlog of them actually searchable
+- This project's own CLAUDE.md decision log is an unusually detailed, continuous version of the same idea</p><p><a href="https://github.com/cwinter1/news/issues/350">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
