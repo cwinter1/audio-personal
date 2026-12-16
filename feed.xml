@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 19:58:58 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:52:32 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -3931,6 +3931,38 @@ Source: https://github.com/cwinter1/news/issues/351</itunes:summary>
 - Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups
 - Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend
 - The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes</p><p><a href="https://github.com/cwinter1/news/issues/351">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 📊 System Architecture Diagrams from Text</title>
+      <itunes:title>📊 System Architecture Diagrams from Text</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/352</link>
+      <guid isPermaLink="false">daily_2026-12-16_system-architecture-diagrams-from-text.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>203</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:14:38</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-16_system-architecture-diagrams-from-text.mp3" length="5268384" type="audio/mpeg" />
+      <description>An LLM can read a codebase sweep and emit valid Mermaid/PlantUML syntax directly, turning 'draw the architecture' from a manual chore into a repeatable, automatable documentation step.
+
+- Mermaid diagrams are just text, so an LLM can generate and a human can diff/review them like any other file
+- A codebase sweep (file list + import graph) gives the model enough structure to infer a reasonable diagram
+- Regenerating the diagram after a refactor is as cheap as re-running the same generation step
+- Validating the generated syntax renders correctly (not just looks plausible) is the one non-obvious gap to check
+
+Source: https://github.com/cwinter1/news/issues/352</description>
+      <itunes:summary>An LLM can read a codebase sweep and emit valid Mermaid/PlantUML syntax directly, turning 'draw the architecture' from a manual chore into a repeatable, automatable documentation step.
+
+- Mermaid diagrams are just text, so an LLM can generate and a human can diff/review them like any other file
+- A codebase sweep (file list + import graph) gives the model enough structure to infer a reasonable diagram
+- Regenerating the diagram after a refactor is as cheap as re-running the same generation step
+- Validating the generated syntax renders correctly (not just looks plausible) is the one non-obvious gap to check
+
+Source: https://github.com/cwinter1/news/issues/352</itunes:summary>
+      <content:encoded><![CDATA[<p>An LLM can read a codebase sweep and emit valid Mermaid/PlantUML syntax directly, turning 'draw the architecture' from a manual chore into a repeatable, automatable documentation step.</p><p>- Mermaid diagrams are just text, so an LLM can generate and a human can diff/review them like any other file
+- A codebase sweep (file list + import graph) gives the model enough structure to infer a reasonable diagram
+- Regenerating the diagram after a refactor is as cheap as re-running the same generation step
+- Validating the generated syntax renders correctly (not just looks plausible) is the one non-obvious gap to check</p><p><a href="https://github.com/cwinter1/news/issues/352">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
