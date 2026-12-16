@@ -1432,5 +1432,15 @@
     "duration_seconds": 878.1,
     "description": "An LLM can read a codebase sweep and emit valid Mermaid/PlantUML syntax directly, turning 'draw the architecture' from a manual chore into a repeatable, automatable documentation step.\n\n- Mermaid diagrams are just text, so an LLM can generate and a human can diff/review them like any other file\n- A codebase sweep (file list + import graph) gives the model enough structure to infer a reasonable diagram\n- Regenerating the diagram after a refactor is as cheap as re-running the same generation step\n- Validating the generated syntax renders correctly (not just looks plausible) is the one non-obvious gap to check",
     "link": "https://github.com/cwinter1/news/issues/352"
+  },
+  {
+    "filename": "fde_2026-12-16_kafkaredpanda-streaming-ingestion-for-vector-pipelines.mp3",
+    "source": "fde",
+    "date": "2026-12-16",
+    "title": "📡 Kafka/Redpanda Streaming Ingestion for Vector Pipelines",
+    "size_bytes": 7615724,
+    "duration_seconds": 1903.9,
+    "description": "Weeks 04-05 built the index and the ranking function; neither gets fed by itself. Something has to notice a claim was filed, updated, or reopened, turn it into an embedding, and land it in the vector store continuously, not as a nightly batch.\n\n- Partition assignment and keying strategy determine ordering guarantees and skew -- get this wrong and events for the same claim can process out of order\n- Idempotent upsert (content-hash keyed) is what makes at-least-once delivery safe to replay without duplicating or corrupting index state\n- Micro-batching with bounded concurrency and backoff is how a consumer keeps up without overwhelming the embedding API or vector store\n- A dead-letter queue with a real replay plan is not optional -- malformed events will happen, and silently dropping them is a data-integrity failure",
+    "link": "https://github.com/cwinter1/news/issues/353"
   }
 ]
