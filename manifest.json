@@ -1422,5 +1422,15 @@
     "duration_seconds": 1872.5,
     "description": "Week 01 established that vector search answers 'which stored vectors are closest to this query vector.' This topic asks a different question first: whether vector search is even the right tool for a given query. A claims database is full of exact identifiers -- policy numbers, claim IDs -- that BM25's keyword ranking handles better than embeddings do.\n\n- BM25 ranks documents by term frequency/inverse document frequency -- excellent for exact identifiers and rare terms embeddings blur together\n- Vector search excels at semantic/paraphrase matching but is weak on exact codes, IDs, and rare-token lookups\n- Hybrid search combines both, typically via reciprocal rank fusion or a weighted score blend\n- The choice isn't either/or -- most production BFSI retrieval systems need both paths for different query shapes",
     "link": "https://github.com/cwinter1/news/issues/351"
+  },
+  {
+    "filename": "daily_2026-12-16_system-architecture-diagrams-from-text.mp3",
+    "source": "daily",
+    "date": "2026-12-16",
+    "title": "📊 System Architecture Diagrams from Text",
+    "size_bytes": 5268384,
+    "duration_seconds": 878.1,
+    "description": "An LLM can read a codebase sweep and emit valid Mermaid/PlantUML syntax directly, turning 'draw the architecture' from a manual chore into a repeatable, automatable documentation step.\n\n- Mermaid diagrams are just text, so an LLM can generate and a human can diff/review them like any other file\n- A codebase sweep (file list + import graph) gives the model enough structure to infer a reasonable diagram\n- Regenerating the diagram after a refactor is as cheap as re-running the same generation step\n- Validating the generated syntax renders correctly (not just looks plausible) is the one non-obvious gap to check",
+    "link": "https://github.com/cwinter1/news/issues/352"
   }
 ]
