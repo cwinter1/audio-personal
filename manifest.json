@@ -1442,5 +1442,15 @@
     "duration_seconds": 1903.9,
     "description": "Weeks 04-05 built the index and the ranking function; neither gets fed by itself. Something has to notice a claim was filed, updated, or reopened, turn it into an embedding, and land it in the vector store continuously, not as a nightly batch.\n\n- Partition assignment and keying strategy determine ordering guarantees and skew -- get this wrong and events for the same claim can process out of order\n- Idempotent upsert (content-hash keyed) is what makes at-least-once delivery safe to replay without duplicating or corrupting index state\n- Micro-batching with bounded concurrency and backoff is how a consumer keeps up without overwhelming the embedding API or vector store\n- A dead-letter queue with a real replay plan is not optional -- malformed events will happen, and silently dropping them is a data-integrity failure",
     "link": "https://github.com/cwinter1/news/issues/353"
+  },
+  {
+    "filename": "daily_2026-12-17_designing-self-healing-pipelines.mp3",
+    "source": "daily",
+    "date": "2026-12-17",
+    "title": "🩹 Designing Self-Healing Pipelines",
+    "size_bytes": 8159948,
+    "duration_seconds": 2039.9,
+    "description": "Naive retries can turn a brief outage into a self-inflicted overload. Exponential backoff (ideally honoring a server's own Retry-After header) and circuit breakers -- which stop calling a failing dependency entirely for a cooldown period -- are what make automated recovery actually safe.\n\n- A fixed retry interval under load amplifies exactly the outage it's trying to survive; exponential backoff spreads retries out\n- A server's own Retry-After header (when present) is more accurate than any guessed backoff schedule\n- A circuit breaker stops a failing dependency from being hammered further, giving it room to recover",
+    "link": "https://github.com/cwinter1/news/issues/354"
   }
 ]
