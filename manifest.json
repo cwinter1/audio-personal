@@ -1452,5 +1452,15 @@
     "duration_seconds": 2039.9,
     "description": "Naive retries can turn a brief outage into a self-inflicted overload. Exponential backoff (ideally honoring a server's own Retry-After header) and circuit breakers -- which stop calling a failing dependency entirely for a cooldown period -- are what make automated recovery actually safe.\n\n- A fixed retry interval under load amplifies exactly the outage it's trying to survive; exponential backoff spreads retries out\n- A server's own Retry-After header (when present) is more accurate than any guessed backoff schedule\n- A circuit breaker stops a failing dependency from being hammered further, giving it room to recover",
     "link": "https://github.com/cwinter1/news/issues/354"
+  },
+  {
+    "filename": "fde_2026-12-17_streaming-vector-infra-against-legacy-sources.mp3",
+    "source": "fde",
+    "date": "2026-12-17",
+    "title": "🏚️ Streaming Vector Infra Against Legacy Sources",
+    "size_bytes": 7664972,
+    "duration_seconds": 1916.2,
+    "description": "Week 06 built the pipeline: Kafka topics, consumer groups, idempotent upsert into the vector index. This topic's lesson is that the source sets the latency floor -- no amount of downstream engineering makes a mainframe nightly batch extract into real-time data, a real and common constraint in BFSI where core systems are still on-prem MSSQL/Oracle or COBOL mainframes with only partial cloud migration.\n\n- Change data capture (CDC) on MSSQL/Oracle has real mechanics -- sys.sp_cdc_enable_table, DBMS_LOGMNR -- with real latency and load implications\n- A watermark/staleness contract is how downstream consumers know how fresh (or stale) the data behind a retrieval result actually is\n- Event-time vs. processing-time merging matters when a legacy batch extract lands hours after the events it describes\n- Being honest about your source's real latency floor is a design input, not a failure to engineer around",
+    "link": "https://github.com/cwinter1/news/issues/355"
   }
 ]
