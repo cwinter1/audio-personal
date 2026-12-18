@@ -1472,5 +1472,15 @@
     "duration_seconds": 1929.6,
     "description": "The harder question behind every AI architecture decision this curriculum has taught how to execute: should this AI system exist at all? Covers problem selection, automation vs. augmentation, build vs. buy, reliability requirements, human-in-the-loop design, ROI, the real cost of a failure, UX, adoption, and how to actually measure success after shipping. The closing question of the AI arc, deliberately placed after cost and architecture vocabulary exists to answer it concretely rather than abstractly.\n\n- Automation (removing the human) and augmentation (assisting the human) are different product bets with different failure tolerances -- conflating them is why an 80%-accurate model sometimes ships and sometimes shouldn't\n- The real cost of a wrong AI decision is almost never the API bill -- it's the cost of the failure it causes downstream, which is the number that should actually gate whether a system ships unsupervised\n- 'Did this work' has to be defined before shipping, in terms the business already tracks -- an AI feature with no pre-defined success metric is one nobody can honestly evaluate six months later",
     "link": "https://github.com/cwinter1/news/issues/356"
+  },
+  {
+    "filename": "fde_2026-12-18_layout-aware-document-parsing.mp3",
+    "source": "fde",
+    "date": "2026-12-18",
+    "title": "📄 Layout-Aware Document Parsing",
+    "size_bytes": 7592684,
+    "duration_seconds": 1898.1,
+    "description": "Weeks 01-07 assumed the input to a pipeline was already a clean vector or a well-formed database row. Real BFSI documents rarely arrive that way -- a claim form is a scanned fax with a ruled table on it, a loan application is a multi-column PDF. This topic is about reconstructing correct reading order and structure before any of that text can be embedded.\n\n- Multi-column layouts break naive top-to-bottom text extraction -- reading order has to be reconstructed from spatial position, not raw document order\n- Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use\n- OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all\n- Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting",
+    "link": "https://github.com/cwinter1/news/issues/357"
   }
 ]
