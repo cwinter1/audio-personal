@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 06:41:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:15:10 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4056,6 +4056,35 @@ Source: https://github.com/cwinter1/news/issues/355</itunes:summary>
 - A watermark/staleness contract is how downstream consumers know how fresh (or stale) the data behind a retrieval result actually is
 - Event-time vs. processing-time merging matters when a legacy batch extract lands hours after the events it describes
 - Being honest about your source's real latency floor is a design input, not a failure to engineer around</p><p><a href="https://github.com/cwinter1/news/issues/355">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🚦 AI Product Thinking: Should You Build This System At All?</title>
+      <itunes:title>🚦 AI Product Thinking: Should You Build This System At All?</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/356</link>
+      <guid isPermaLink="false">daily_2026-12-18_ai-product-thinking-should-you-build-this-system-at-all.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>207</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:10</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-18_ai-product-thinking-should-you-build-this-system-at-all.mp3" length="7718828" type="audio/mpeg" />
+      <description>The harder question behind every AI architecture decision this curriculum has taught how to execute: should this AI system exist at all? Covers problem selection, automation vs. augmentation, build vs. buy, reliability requirements, human-in-the-loop design, ROI, the real cost of a failure, UX, adoption, and how to actually measure success after shipping. The closing question of the AI arc, deliberately placed after cost and architecture vocabulary exists to answer it concretely rather than abstractly.
+
+- Automation (removing the human) and augmentation (assisting the human) are different product bets with different failure tolerances -- conflating them is why an 80%-accurate model sometimes ships and sometimes shouldn't
+- The real cost of a wrong AI decision is almost never the API bill -- it's the cost of the failure it causes downstream, which is the number that should actually gate whether a system ships unsupervised
+- 'Did this work' has to be defined before shipping, in terms the business already tracks -- an AI feature with no pre-defined success metric is one nobody can honestly evaluate six months later
+
+Source: https://github.com/cwinter1/news/issues/356</description>
+      <itunes:summary>The harder question behind every AI architecture decision this curriculum has taught how to execute: should this AI system exist at all? Covers problem selection, automation vs. augmentation, build vs. buy, reliability requirements, human-in-the-loop design, ROI, the real cost of a failure, UX, adoption, and how to actually measure success after shipping. The closing question of the AI arc, deliberately placed after cost and architecture vocabulary exists to answer it concretely rather than abstractly.
+
+- Automation (removing the human) and augmentation (assisting the human) are different product bets with different failure tolerances -- conflating them is why an 80%-accurate model sometimes ships and sometimes shouldn't
+- The real cost of a wrong AI decision is almost never the API bill -- it's the cost of the failure it causes downstream, which is the number that should actually gate whether a system ships unsupervised
+- 'Did this work' has to be defined before shipping, in terms the business already tracks -- an AI feature with no pre-defined success metric is one nobody can honestly evaluate six months later
+
+Source: https://github.com/cwinter1/news/issues/356</itunes:summary>
+      <content:encoded><![CDATA[<p>The harder question behind every AI architecture decision this curriculum has taught how to execute: should this AI system exist at all? Covers problem selection, automation vs. augmentation, build vs. buy, reliability requirements, human-in-the-loop design, ROI, the real cost of a failure, UX, adoption, and how to actually measure success after shipping. The closing question of the AI arc, deliberately placed after cost and architecture vocabulary exists to answer it concretely rather than abstractly.</p><p>- Automation (removing the human) and augmentation (assisting the human) are different product bets with different failure tolerances -- conflating them is why an 80%-accurate model sometimes ships and sometimes shouldn't
+- The real cost of a wrong AI decision is almost never the API bill -- it's the cost of the failure it causes downstream, which is the number that should actually gate whether a system ships unsupervised
+- 'Did this work' has to be defined before shipping, in terms the business already tracks -- an AI feature with no pre-defined success metric is one nobody can honestly evaluate six months later</p><p><a href="https://github.com/cwinter1/news/issues/356">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
