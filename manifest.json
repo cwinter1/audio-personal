@@ -1492,5 +1492,15 @@
     "duration_seconds": 1961.7,
     "description": "Sleep cycles through distinct stages (light, deep, REM) roughly every 90 minutes, each serving different restorative functions. Heart rate variability (HRV) is one of the more reliable proxies for how well recovery is actually going, beyond just hours slept.\n\n- Deep sleep is when most physical recovery happens; REM sleep is more tied to memory consolidation and cognitive recovery\n- HRV trends over weeks are far more informative than any single night's number\n- Consistent sleep/wake timing matters roughly as much as total duration",
     "link": "https://github.com/cwinter1/news/issues/358"
+  },
+  {
+    "filename": "fde_2026-12-19_semantic-chunking-strategies.mp3",
+    "source": "fde",
+    "date": "2026-12-19",
+    "title": "✂️ Semantic Chunking Strategies",
+    "size_bytes": 7161068,
+    "duration_seconds": 1790.2,
+    "description": "Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.\n\n- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half\n- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute\n- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size\n- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance",
+    "link": "https://github.com/cwinter1/news/issues/359"
   }
 ]
