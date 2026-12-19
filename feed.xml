@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Fri, 18 Dec 2026 06:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:05:10 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4117,6 +4117,35 @@ Source: https://github.com/cwinter1/news/issues/357</itunes:summary>
 - Ruled-line table detection and multi-row header flattening turn a scanned table into structured rows a pipeline can use
 - OCR fallback (scanned vs. digital page detection, DPI/deskew, per-word confidence as a routing signal) is what makes a mixed-quality document set handleable at all
 - Strategy selection (hi_res vs. fast vs. ocr_only) is a real cost/accuracy tradeoff, not a single 'best' setting</p><p><a href="https://github.com/cwinter1/news/issues/357">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 😴 Sleep Architecture &amp; Recovery</title>
+      <itunes:title>😴 Sleep Architecture &amp; Recovery</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/358</link>
+      <guid isPermaLink="false">daily_2026-12-19_sleep-architecture-recovery.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>209</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:42</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-19_sleep-architecture-recovery.mp3" length="7846892" type="audio/mpeg" />
+      <description>Sleep cycles through distinct stages (light, deep, REM) roughly every 90 minutes, each serving different restorative functions. Heart rate variability (HRV) is one of the more reliable proxies for how well recovery is actually going, beyond just hours slept.
+
+- Deep sleep is when most physical recovery happens; REM sleep is more tied to memory consolidation and cognitive recovery
+- HRV trends over weeks are far more informative than any single night's number
+- Consistent sleep/wake timing matters roughly as much as total duration
+
+Source: https://github.com/cwinter1/news/issues/358</description>
+      <itunes:summary>Sleep cycles through distinct stages (light, deep, REM) roughly every 90 minutes, each serving different restorative functions. Heart rate variability (HRV) is one of the more reliable proxies for how well recovery is actually going, beyond just hours slept.
+
+- Deep sleep is when most physical recovery happens; REM sleep is more tied to memory consolidation and cognitive recovery
+- HRV trends over weeks are far more informative than any single night's number
+- Consistent sleep/wake timing matters roughly as much as total duration
+
+Source: https://github.com/cwinter1/news/issues/358</itunes:summary>
+      <content:encoded><![CDATA[<p>Sleep cycles through distinct stages (light, deep, REM) roughly every 90 minutes, each serving different restorative functions. Heart rate variability (HRV) is one of the more reliable proxies for how well recovery is actually going, beyond just hours slept.</p><p>- Deep sleep is when most physical recovery happens; REM sleep is more tied to memory consolidation and cognitive recovery
+- HRV trends over weeks are far more informative than any single night's number
+- Consistent sleep/wake timing matters roughly as much as total duration</p><p><a href="https://github.com/cwinter1/news/issues/358">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
