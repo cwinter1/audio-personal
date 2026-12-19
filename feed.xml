@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 05:05:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:50:41 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4146,6 +4146,38 @@ Source: https://github.com/cwinter1/news/issues/358</itunes:summary>
       <content:encoded><![CDATA[<p>Sleep cycles through distinct stages (light, deep, REM) roughly every 90 minutes, each serving different restorative functions. Heart rate variability (HRV) is one of the more reliable proxies for how well recovery is actually going, beyond just hours slept.</p><p>- Deep sleep is when most physical recovery happens; REM sleep is more tied to memory consolidation and cognitive recovery
 - HRV trends over weeks are far more informative than any single night's number
 - Consistent sleep/wake timing matters roughly as much as total duration</p><p><a href="https://github.com/cwinter1/news/issues/358">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] ✂️ Semantic Chunking Strategies</title>
+      <itunes:title>✂️ Semantic Chunking Strategies</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/359</link>
+      <guid isPermaLink="false">fde_2026-12-19_semantic-chunking-strategies.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>210</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:29:50</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-19_semantic-chunking-strategies.mp3" length="7161068" type="audio/mpeg" />
+      <description>Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.
+
+- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half
+- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
+- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
+- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance
+
+Source: https://github.com/cwinter1/news/issues/359</description>
+      <itunes:summary>Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.
+
+- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half
+- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
+- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
+- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance
+
+Source: https://github.com/cwinter1/news/issues/359</itunes:summary>
+      <content:encoded><![CDATA[<p>Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.</p><p>- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half
+- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
+- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
+- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance</p><p><a href="https://github.com/cwinter1/news/issues/359">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
