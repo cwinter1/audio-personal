@@ -1502,5 +1502,15 @@
     "duration_seconds": 1790.2,
     "description": "Week 08 turned a scanned form or PDF into clean text and structured elements. Before any of that text can be embedded and searched, it has to be split into pieces small enough for an embedding model's context window and a retrieval system's relevance granularity -- and splitting badly silently degrades every downstream retrieval result.\n\n- Fixed-size chunking is the simplest baseline but routinely cuts sentences and arguments in half\n- Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute\n- Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size\n- Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance",
     "link": "https://github.com/cwinter1/news/issues/359"
+  },
+  {
+    "filename": "daily_2026-12-20_zone-2-training-cardiovascular-base-building.mp3",
+    "source": "daily",
+    "date": "2026-12-20",
+    "title": "🏃 Zone 2 Training & Cardiovascular Base Building",
+    "size_bytes": 6777548,
+    "duration_seconds": 1694.3,
+    "description": "Zone 2 is the intensity where you're primarily burning fat for fuel and can still hold a conversation -- roughly 60-70% of max heart rate. Building a large aerobic base at this intensity is what most endurance-training frameworks treat as the foundation everything else sits on.\n\n- Zone 2 improves mitochondrial density and fat-oxidation capacity, which higher intensities don't train as effectively\n- Most recreational athletes train too hard on 'easy' days, which blunts the specific adaptation Zone 2 targets\n- A rough field test: if you can't hold a full conversation, you're probably above Zone 2",
+    "link": "https://github.com/cwinter1/news/issues/360"
   }
 ]
