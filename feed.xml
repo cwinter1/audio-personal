@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 05:50:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 04:55:02 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4178,6 +4178,35 @@ Source: https://github.com/cwinter1/news/issues/359</itunes:summary>
 - Semantic chunking (splitting on meaning boundaries, not just character counts) generally retrieves better but costs more to compute
 - Chunk size is a real tuning parameter that trades off retrieval precision against context completeness -- there's no universal right size
 - Overlap between chunks is a deliberate mitigation for boundary information loss, not free insurance</p><p><a href="https://github.com/cwinter1/news/issues/359">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🏃 Zone 2 Training &amp; Cardiovascular Base Building</title>
+      <itunes:title>🏃 Zone 2 Training &amp; Cardiovascular Base Building</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/360</link>
+      <guid isPermaLink="false">daily_2026-12-20_zone-2-training-cardiovascular-base-building.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>211</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:28:14</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-20_zone-2-training-cardiovascular-base-building.mp3" length="6777548" type="audio/mpeg" />
+      <description>Zone 2 is the intensity where you're primarily burning fat for fuel and can still hold a conversation -- roughly 60-70% of max heart rate. Building a large aerobic base at this intensity is what most endurance-training frameworks treat as the foundation everything else sits on.
+
+- Zone 2 improves mitochondrial density and fat-oxidation capacity, which higher intensities don't train as effectively
+- Most recreational athletes train too hard on 'easy' days, which blunts the specific adaptation Zone 2 targets
+- A rough field test: if you can't hold a full conversation, you're probably above Zone 2
+
+Source: https://github.com/cwinter1/news/issues/360</description>
+      <itunes:summary>Zone 2 is the intensity where you're primarily burning fat for fuel and can still hold a conversation -- roughly 60-70% of max heart rate. Building a large aerobic base at this intensity is what most endurance-training frameworks treat as the foundation everything else sits on.
+
+- Zone 2 improves mitochondrial density and fat-oxidation capacity, which higher intensities don't train as effectively
+- Most recreational athletes train too hard on 'easy' days, which blunts the specific adaptation Zone 2 targets
+- A rough field test: if you can't hold a full conversation, you're probably above Zone 2
+
+Source: https://github.com/cwinter1/news/issues/360</itunes:summary>
+      <content:encoded><![CDATA[<p>Zone 2 is the intensity where you're primarily burning fat for fuel and can still hold a conversation -- roughly 60-70% of max heart rate. Building a large aerobic base at this intensity is what most endurance-training frameworks treat as the foundation everything else sits on.</p><p>- Zone 2 improves mitochondrial density and fat-oxidation capacity, which higher intensities don't train as effectively
+- Most recreational athletes train too hard on 'easy' days, which blunts the specific adaptation Zone 2 targets
+- A rough field test: if you can't hold a full conversation, you're probably above Zone 2</p><p><a href="https://github.com/cwinter1/news/issues/360">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
