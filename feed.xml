@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 05:44:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:30:44 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4239,6 +4239,35 @@ Source: https://github.com/cwinter1/news/issues/361</itunes:summary>
 - Referential integrity across synthetic tables (a synthetic claim referencing a synthetic policy) has to be maintained deliberately
 - Domain-specific generators (policy numbers, claim statuses, realistic date sequences) beat generic fake-data libraries for BFSI-specific fields
 - Synthetic data is a compliance control, not just a testing convenience -- it removes real-PII exposure from non-production environments entirely</p><p><a href="https://github.com/cwinter1/news/issues/361">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🏋️ Strength Training Periodization for Longevity</title>
+      <itunes:title>🏋️ Strength Training Periodization for Longevity</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/362</link>
+      <guid isPermaLink="false">daily_2026-12-21_strength-training-periodization-for-longevity.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>213</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:33</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-21_strength-training-periodization-for-longevity.mp3" length="7331084" type="audio/mpeg" />
+      <description>Periodization varies training volume and intensity across weeks and months rather than training the same way every session -- reducing injury risk and avoiding the plateau that comes from constant, undifferentiated effort.
+
+- A deload week (deliberately reduced volume/intensity) is a planned recovery mechanism, not a sign of weakness
+- Linear periodization (progressively heavier, lower-rep) and undulating periodization (varying rep ranges within a week) solve different problems
+- For longevity specifically, maintaining strength as you age matters more than peak numbers in your 20s
+
+Source: https://github.com/cwinter1/news/issues/362</description>
+      <itunes:summary>Periodization varies training volume and intensity across weeks and months rather than training the same way every session -- reducing injury risk and avoiding the plateau that comes from constant, undifferentiated effort.
+
+- A deload week (deliberately reduced volume/intensity) is a planned recovery mechanism, not a sign of weakness
+- Linear periodization (progressively heavier, lower-rep) and undulating periodization (varying rep ranges within a week) solve different problems
+- For longevity specifically, maintaining strength as you age matters more than peak numbers in your 20s
+
+Source: https://github.com/cwinter1/news/issues/362</itunes:summary>
+      <content:encoded><![CDATA[<p>Periodization varies training volume and intensity across weeks and months rather than training the same way every session -- reducing injury risk and avoiding the plateau that comes from constant, undifferentiated effort.</p><p>- A deload week (deliberately reduced volume/intensity) is a planned recovery mechanism, not a sign of weakness
+- Linear periodization (progressively heavier, lower-rep) and undulating periodization (varying rep ranges within a week) solve different problems
+- For longevity specifically, maintaining strength as you age matters more than peak numbers in your 20s</p><p><a href="https://github.com/cwinter1/news/issues/362">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
