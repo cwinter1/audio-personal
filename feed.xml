@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 06:23:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:45:41 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4300,6 +4300,35 @@ Source: https://github.com/cwinter1/news/issues/363</itunes:summary>
 - Re-embedding on every model upgrade is expensive at scale -- a staleness/freshness gate lets you decide what's worth re-embedding now vs. later
 - Idempotent upsert (from Week 06's pattern) is what makes incremental updates safe to retry without corrupting the index
 - An embedding-model version is itself metadata worth tracking per vector, not an implicit assumption</p><p><a href="https://github.com/cwinter1/news/issues/363">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🥗 Nutrition Science Basics: Macros, Micros &amp; Myths</title>
+      <itunes:title>🥗 Nutrition Science Basics: Macros, Micros &amp; Myths</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/364</link>
+      <guid isPermaLink="false">daily_2026-12-22_nutrition-science-basics-macros-micros-myths.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>215</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:28:46</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-22_nutrition-science-basics-macros-micros-myths.mp3" length="6903020" type="audio/mpeg" />
+      <description>Macronutrients (protein, carbs, fat) and micronutrients (vitamins, minerals) both matter, but far more nutrition advice is trend-driven than evidence-driven. A small number of well-supported principles cover most of the practical ground.
+
+- Protein intake and total calorie balance matter more for most goals than which specific diet framework you follow
+- Micronutrient deficiency is more common from restrictive diets than from 'normal' eating patterns
+- Most viral nutrition claims outrun the actual evidence behind them by a wide margin
+
+Source: https://github.com/cwinter1/news/issues/364</description>
+      <itunes:summary>Macronutrients (protein, carbs, fat) and micronutrients (vitamins, minerals) both matter, but far more nutrition advice is trend-driven than evidence-driven. A small number of well-supported principles cover most of the practical ground.
+
+- Protein intake and total calorie balance matter more for most goals than which specific diet framework you follow
+- Micronutrient deficiency is more common from restrictive diets than from 'normal' eating patterns
+- Most viral nutrition claims outrun the actual evidence behind them by a wide margin
+
+Source: https://github.com/cwinter1/news/issues/364</itunes:summary>
+      <content:encoded><![CDATA[<p>Macronutrients (protein, carbs, fat) and micronutrients (vitamins, minerals) both matter, but far more nutrition advice is trend-driven than evidence-driven. A small number of well-supported principles cover most of the practical ground.</p><p>- Protein intake and total calorie balance matter more for most goals than which specific diet framework you follow
+- Micronutrient deficiency is more common from restrictive diets than from 'normal' eating patterns
+- Most viral nutrition claims outrun the actual evidence behind them by a wide margin</p><p><a href="https://github.com/cwinter1/news/issues/364">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
