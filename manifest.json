@@ -1572,5 +1572,15 @@
     "duration_seconds": 1976.1,
     "description": "The gut microbiome -- trillions of bacteria living in the digestive tract -- communicates with the brain via the gut-brain axis, and is shaped heavily by diet, especially fiber intake and fermented foods.\n\n- Fiber is largely what feeds beneficial gut bacteria; a lack of dietary diversity tends to reduce microbiome diversity\n- The gut-brain axis is a real, bidirectional communication pathway, not just a metaphor\n- Fermented foods (yogurt, kimchi, ginger beer's own culture) introduce live bacterial cultures, though effects vary by strain and person",
     "link": "https://github.com/cwinter1/news/issues/366"
+  },
+  {
+    "filename": "fde_2026-12-23_dataprep-for-cobolmainframe-sourced-documents.mp3",
+    "source": "fde",
+    "date": "2026-12-23",
+    "title": "🖥️ DataPrep for COBOL/Mainframe-Sourced Documents",
+    "size_bytes": 7268492,
+    "duration_seconds": 1817.1,
+    "description": "Real BFSI DataPrep can't assume its input source is a reasonably modern document. A large share of core transaction and policy data in Israeli (and much real-world) FinServ still lives on COBOL mainframes -- this topic is about extracting usable data from that world into a modern pipeline.\n\n- Copybooks define fixed-width record layouts via byte offsets -- there's no self-describing schema, you parse against the copybook definition\n- EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error\n- COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently\n- This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry",
+    "link": "https://github.com/cwinter1/news/issues/367"
   }
 ]
