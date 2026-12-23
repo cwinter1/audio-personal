@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 05:59:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:38:53 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4390,6 +4390,38 @@ Source: https://github.com/cwinter1/news/issues/366</itunes:summary>
       <content:encoded><![CDATA[<p>The gut microbiome -- trillions of bacteria living in the digestive tract -- communicates with the brain via the gut-brain axis, and is shaped heavily by diet, especially fiber intake and fermented foods.</p><p>- Fiber is largely what feeds beneficial gut bacteria; a lack of dietary diversity tends to reduce microbiome diversity
 - The gut-brain axis is a real, bidirectional communication pathway, not just a metaphor
 - Fermented foods (yogurt, kimchi, ginger beer's own culture) introduce live bacterial cultures, though effects vary by strain and person</p><p><a href="https://github.com/cwinter1/news/issues/366">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[FDE] 🖥️ DataPrep for COBOL/Mainframe-Sourced Documents</title>
+      <itunes:title>🖥️ DataPrep for COBOL/Mainframe-Sourced Documents</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/367</link>
+      <guid isPermaLink="false">fde_2026-12-23_dataprep-for-cobolmainframe-sourced-documents.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+      <itunes:episode>218</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:30:17</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/fde_2026-12-23_dataprep-for-cobolmainframe-sourced-documents.mp3" length="7268492" type="audio/mpeg" />
+      <description>Real BFSI DataPrep can't assume its input source is a reasonably modern document. A large share of core transaction and policy data in Israeli (and much real-world) FinServ still lives on COBOL mainframes -- this topic is about extracting usable data from that world into a modern pipeline.
+
+- Copybooks define fixed-width record layouts via byte offsets -- there's no self-describing schema, you parse against the copybook definition
+- EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error
+- COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently
+- This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry
+
+Source: https://github.com/cwinter1/news/issues/367</description>
+      <itunes:summary>Real BFSI DataPrep can't assume its input source is a reasonably modern document. A large share of core transaction and policy data in Israeli (and much real-world) FinServ still lives on COBOL mainframes -- this topic is about extracting usable data from that world into a modern pipeline.
+
+- Copybooks define fixed-width record layouts via byte offsets -- there's no self-describing schema, you parse against the copybook definition
+- EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error
+- COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently
+- This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry
+
+Source: https://github.com/cwinter1/news/issues/367</itunes:summary>
+      <content:encoded><![CDATA[<p>Real BFSI DataPrep can't assume its input source is a reasonably modern document. A large share of core transaction and policy data in Israeli (and much real-world) FinServ still lives on COBOL mainframes -- this topic is about extracting usable data from that world into a modern pipeline.</p><p>- Copybooks define fixed-width record layouts via byte offsets -- there's no self-describing schema, you parse against the copybook definition
+- EBCDIC is a different character encoding than ASCII/UTF-8 -- reading mainframe extracts wrong here produces silently garbled text, not an error
+- COMP-3 (packed decimal) and zoned-decimal formats pack numeric data at the byte level -- getting the unpacking wrong corrupts numbers silently
+- This is a real, common BFSI constraint, not a legacy edge case -- partial cloud migration is the norm, not the exception, in this industry</p><p><a href="https://github.com/cwinter1/news/issues/367">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
