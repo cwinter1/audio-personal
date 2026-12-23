@@ -23,7 +23,7 @@
       <title>AI Daily Brief — Personal Audio Archive</title>
       <link>https://github.com/cwinter1/audio-personal</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 07:13:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:59:44 +0000</lastBuildDate>
     <item>
       <title>[Daily] 🚀 Capstone: Streaming Pipeline</title>
       <itunes:title>🚀 Capstone: Streaming Pipeline</itunes:title>
@@ -4361,6 +4361,35 @@ Source: https://github.com/cwinter1/news/issues/365</itunes:summary>
 - Idempotent task design (deterministic IDs, safe-to-retry writes) is what makes a pipeline recoverable after a partial failure, not just after a clean run
 - Each stage (parse, chunk, embed, upsert) should be independently retryable without re-running the whole pipeline from scratch
 - Orchestration failures need visibility -- a silently-stuck pipeline stage is worse than one that fails loudly</p><p><a href="https://github.com/cwinter1/news/issues/365">Source</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>[Daily] 🦠 The Gut Microbiome &amp; Digestive Health</title>
+      <itunes:title>🦠 The Gut Microbiome &amp; Digestive Health</itunes:title>
+      <link>https://github.com/cwinter1/news/issues/366</link>
+      <guid isPermaLink="false">daily_2026-12-23_the-gut-microbiome-digestive-health.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+      <itunes:episode>217</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>00:32:56</itunes:duration>
+      <enclosure url="https://cdn.jsdelivr.net/gh/cwinter1/audio-personal@main/audio/daily_2026-12-23_the-gut-microbiome-digestive-health.mp3" length="7904492" type="audio/mpeg" />
+      <description>The gut microbiome -- trillions of bacteria living in the digestive tract -- communicates with the brain via the gut-brain axis, and is shaped heavily by diet, especially fiber intake and fermented foods.
+
+- Fiber is largely what feeds beneficial gut bacteria; a lack of dietary diversity tends to reduce microbiome diversity
+- The gut-brain axis is a real, bidirectional communication pathway, not just a metaphor
+- Fermented foods (yogurt, kimchi, ginger beer's own culture) introduce live bacterial cultures, though effects vary by strain and person
+
+Source: https://github.com/cwinter1/news/issues/366</description>
+      <itunes:summary>The gut microbiome -- trillions of bacteria living in the digestive tract -- communicates with the brain via the gut-brain axis, and is shaped heavily by diet, especially fiber intake and fermented foods.
+
+- Fiber is largely what feeds beneficial gut bacteria; a lack of dietary diversity tends to reduce microbiome diversity
+- The gut-brain axis is a real, bidirectional communication pathway, not just a metaphor
+- Fermented foods (yogurt, kimchi, ginger beer's own culture) introduce live bacterial cultures, though effects vary by strain and person
+
+Source: https://github.com/cwinter1/news/issues/366</itunes:summary>
+      <content:encoded><![CDATA[<p>The gut microbiome -- trillions of bacteria living in the digestive tract -- communicates with the brain via the gut-brain axis, and is shaped heavily by diet, especially fiber intake and fermented foods.</p><p>- Fiber is largely what feeds beneficial gut bacteria; a lack of dietary diversity tends to reduce microbiome diversity
+- The gut-brain axis is a real, bidirectional communication pathway, not just a metaphor
+- Fermented foods (yogurt, kimchi, ginger beer's own culture) introduce live bacterial cultures, though effects vary by strain and person</p><p><a href="https://github.com/cwinter1/news/issues/366">Source</a></p>]]></content:encoded>
     </item>
   </channel>
 </rss>
