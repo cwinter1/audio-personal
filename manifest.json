@@ -1562,5 +1562,15 @@
     "duration_seconds": 1968.9,
     "description": "The previous topics each built one stage of a real DataPrep pipeline in isolation: parse a document, chunk it, decide when to re-embed it. This topic wires those stages together into one orchestrated pipeline and treats the orchestration itself as a first-class engineering problem, not just glue code.\n\n- DAG-based orchestration (the same pattern behind Airflow) makes a multi-stage pipeline's dependencies and retry behavior explicit\n- Idempotent task design (deterministic IDs, safe-to-retry writes) is what makes a pipeline recoverable after a partial failure, not just after a clean run\n- Each stage (parse, chunk, embed, upsert) should be independently retryable without re-running the whole pipeline from scratch\n- Orchestration failures need visibility -- a silently-stuck pipeline stage is worse than one that fails loudly",
     "link": "https://github.com/cwinter1/news/issues/365"
+  },
+  {
+    "filename": "daily_2026-12-23_the-gut-microbiome-digestive-health.mp3",
+    "source": "daily",
+    "date": "2026-12-23",
+    "title": "🦠 The Gut Microbiome & Digestive Health",
+    "size_bytes": 7904492,
+    "duration_seconds": 1976.1,
+    "description": "The gut microbiome -- trillions of bacteria living in the digestive tract -- communicates with the brain via the gut-brain axis, and is shaped heavily by diet, especially fiber intake and fermented foods.\n\n- Fiber is largely what feeds beneficial gut bacteria; a lack of dietary diversity tends to reduce microbiome diversity\n- The gut-brain axis is a real, bidirectional communication pathway, not just a metaphor\n- Fermented foods (yogurt, kimchi, ginger beer's own culture) introduce live bacterial cultures, though effects vary by strain and person",
+    "link": "https://github.com/cwinter1/news/issues/366"
   }
 ]
